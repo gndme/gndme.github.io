@@ -6,12 +6,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ---
 
-## [Unreleased]
+## [0.7.0] - 2026-12-10
 
 ### Added
 - Connected the live TT25 Investment Consulting domain (`https://tt25.vn`) across the homepage, case studies hub, TT25 case study, profile entity metadata, and repository documentation.
 - Added official TT25 Investment Consulting and TÂN THANH DUNG brand assets.
 - Added three production-ready TT25 case study views covering the public website, SLA Command Center, and five-stage case workflow.
+- Added SVG favicon (`assets/favicon.svg`) across all pages and Open Graph metadata on `pages/design-system.html`.
 
 ### Fixed
 - Corrected the canonical URL and internal navigation paths on the TT25 case study page.
@@ -19,6 +20,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 - Repaired broken navigation, footer, script, and canonical paths across nested case study and brand pages.
 - Restored the native cursor as a safe fallback and improved mobile navigation, responsive case-study layouts, focus states, and reduced-motion behavior.
 - Turned Journal topic chips into working filters and removed false “Read entry” affordances.
+- Updated nested page breadcrumb home links (`../../index.html` -> `/`) and fixed inline `justify-between` flex rules to `justify-content: space-between;`.
 
 ## [0.6.0] - 2026-07-29
 
