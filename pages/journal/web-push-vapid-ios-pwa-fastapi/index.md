@@ -64,6 +64,8 @@ When operating internal operations consoles at **TUCTAC Studio** and **FIXORY La
 2. **Standalone Web App Manifest:** Your `manifest.json` must declare `"display": "standalone"` (or `"fullscreen"`).
 3. **Home Screen installation + user gesture:** On iOS, `Notification` and `pushManager` are unavailable in regular Safari tabs. The user must tap **Share → Add to Home Screen**, open the installed icon, and tap an explicit **Enable Notifications** button that triggers `Notification.requestPermission()`.
 
+*Reference implementation (sanitized from production architecture; private repository code omitted):*
+
 ```json
 {
   "name": "Operations Console",

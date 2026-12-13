@@ -66,6 +66,8 @@ To eliminate race conditions without overcomplicating infrastructure, the reserv
 
 Separate physical stock from temporary checkout holds so you never lose track of what is actually on the shelf versus what is mid-payment:
 
+*Reference implementation (sanitized from production architecture; private repository code omitted):*
+
 ```sql
 CREATE TABLE product_variants (
     id              BIGSERIAL PRIMARY KEY,

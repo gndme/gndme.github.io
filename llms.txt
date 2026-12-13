@@ -27,6 +27,7 @@
 ## Engineering Journal
 
 - [Builder Journal](https://gndme.github.io/journal.html): Notes on Business OS architecture, commerce state machines, robotics validation, and hardware repair.
+- [SEO, GEO & AEO for D2C & Local Service Brands](https://gndme.github.io/journal/d2c-seo-geo-aeo-ssg-jsonld-llmstxt/): Programmatic SSG knowledge hubs (250 pages at FIXORY Lab), Product/Offer JSON-LD, and llms.txt for D2C & local operations.
 - [Preventing Overselling in Limited-Drop D2C with 15-Minute Checkout Holds](https://gndme.github.io/journal/prevent-overselling-15-minute-checkout-hold-postgresql/): PostgreSQL SELECT FOR UPDATE row locks and 15-minute checkout holds in FastAPI, backed by TUCTAC Studio & FIXORY Lab.
 - [Architecting Multi-Currency D2C Checkout (VND & USD) with Server-Authoritative Pricing](https://gndme.github.io/journal/multi-currency-d2c-checkout-vnd-usd-fastapi/): Unifying VND QR transfer and USD PayPal/Stripe with PII-masked public tracking, backed by TUCTAC Studio & FIXORY Lab.
 - [Web Push (VAPID) & iOS PWA App Badge with FastAPI (No Firebase)](https://gndme.github.io/journal/web-push-vapid-ios-pwa-fastapi/): Production guide for pywebpush VAPID notifications, 410 Gone cleanup, and iOS 16.4+ PWA app badges.

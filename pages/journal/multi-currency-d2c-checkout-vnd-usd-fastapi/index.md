@@ -69,6 +69,8 @@ Splitting these into two separate codebases doubles catalog and inventory mainte
 
 Never accept `subtotal`, `shipping_fee`, or `total` from the client payload. A dedicated `CurrencyResolver` and `PricingService` should resolve the market from the destination country and compute totals from authoritative variant prices:
 
+*Reference implementation (sanitized from production architecture; private repository code omitted):*
+
 ```python
 from dataclasses import dataclass
 from decimal import Decimal
