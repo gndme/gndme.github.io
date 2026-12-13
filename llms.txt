@@ -21,8 +21,8 @@
 - [Case Studies Hub](https://gndme.github.io/case-studies.html): Production operating system case studies across four operational domains.
 - [FIXORY Lab Case Study](https://gndme.github.io/case-studies/fixory-lab/): Queue-first Repair OS across 2 HCMC labs, 24 backend modules, 21 build-time invariants, browser gear diagnostics, and public tracking.
 - [TUCTAC Studio Case Study](https://gndme.github.io/case-studies/tuctac-studio/): Multi-currency D2C storefront and Studio OS (VND/USD) with OrderFSM, 15-minute checkout holds, and 4-gate deploy validation.
-- [TÂN THANH DUNG Case Study](https://gndme.github.io/case-studies/tan-thanh-dung/): Connected corporate website and PlasticApp Manufacturing OS linking B2B orders, warehouse inventory, and production scheduling.
-- [TT25 Investment Consulting Case Study](https://gndme.github.io/case-studies/tt25/): Legal & Immigration Service OS with SLA queues, document checklists, and role-based case workflows.
+- [TÂN THANH DUNG Case Study](https://gndme.github.io/case-studies/tan-thanh-dung/): Corporate website and PlasticApp manufacturing operating system built for TÂN THANH DUNG.
+- [TT25 Investment Consulting Case Study](https://gndme.github.io/case-studies/tt25/): Public website and internal service operating system built for TT25 Investment Consulting.
 
 ## Engineering Journal
 
