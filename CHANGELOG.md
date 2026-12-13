@@ -6,6 +6,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ---
 
+## [1.1.0] - 2026-12-13
+
+### Changed
+- Redesigned the site into an **Architectural Product Studio** light theme (`#F8F7F4` warm paper, `#141413` ink, 12-column `1160px` grid, `Plus Jakarta Sans` + `Inter` + `JetBrains Mono`).
+- Rebuilt `pages/index.html` around a 12-column split hero, large 2×2 framed case-study screenshot showcase, 4-column brands grid, and 2-column writing strip.
+- Updated `assets/favicon.svg` and light-theme contrast across all case-study and journal components (`styles/style.css?v=7.0.0`).
+
+---
+
 ## [1.0.1] - 2026-12-13
 
 ### Fixed
