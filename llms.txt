@@ -26,7 +26,9 @@
 
 ## Engineering Journal
 
-- [Builder Journal](https://gndme.github.io/journal.html): Notes on Business OS architecture, workflow engineering, and manufacturing telemetry.
+- [Builder Journal](https://gndme.github.io/journal.html): Notes on Business OS architecture, commerce state machines, robotics validation, and hardware repair.
+- [OrderFSM & Pre-Deploy Schema Gates in Multi-Currency D2C](https://gndme.github.io/journal/orderfsm-and-schema-gates/): Centralized order state machines, 15-minute checkout holds, and live PostgreSQL schema checks at TUCTAC Studio.
+- [Separating Simulation, CAD, and Physical Validation in Desktop Robotics](https://gndme.github.io/journal/separating-sim-cad-physical-validation/): Isolating Three.js/SciPy kinematics, OpenCV calibration, and SOLIDWORKS CAD checks from benchtop validation in Arsvix RPS-01.
 - [Why Queue-First Architecture Matters in Hardware Repair](https://gndme.github.io/journal/queue-first-repair-architecture/): Replacing passive CRUD tickets with deterministic queues and SLA timers in FIXORY Lab.
 - [Workflow Before CRUD: The Core Design Principle](https://gndme.github.io/journal/workflow-before-crud/): Modeling operational state machines and transitions before database tables.
 

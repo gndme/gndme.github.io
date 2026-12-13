@@ -33,13 +33,13 @@ main_class: "journal-article"
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../../styles/style.css?v=7.2.1">
+    <link rel="stylesheet" href="../../styles/style.css?v=7.3.0">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@graph": [
         {
-          "@type": "Article",
+          "@type": "TechArticle",
           "@id": "https://gndme.github.io/journal/queue-first-repair-architecture/#article",
           "headline": "Why Queue-First Architecture Matters in Hardware Repair",
           "url": "https://gndme.github.io/journal/queue-first-repair-architecture/",
@@ -107,8 +107,19 @@ main_class: "journal-article"
                     <p>Queue-first repair architecture organizes every device around the next required action instead of leaving orders as passive database records. At FIXORY Lab, each repair carries a technical state, accountable owner, SLA position, required evidence, and customer-facing progress—allowing two labs to coordinate daily intake through a controlled state-machine workflow.</p>
                 </section>
 
+                <nav class="journal-toc" aria-label="On this page">
+                    <div class="journal-toc-title">On This Page</div>
+                    <ol>
+                        <li><a href="#invisible-work">The Failure Mode Is Invisible Work</a></li>
+                        <li><a href="#queue-decision-surface">The Queue Is a Decision Surface</a></li>
+                        <li><a href="#explicit-states">Explicit States Create a Shared Language</a></li>
+                        <li><a href="#sla-control">SLA Control Before a Deadline Is Missed</a></li>
+                        <li><a href="#diagnostics-and-qc">Diagnostics &amp; QC Must Be Part of the Workflow</a></li>
+                    </ol>
+                </nav>
+
                 <section>
-                    <h2>THE FAILURE MODE IS NOT MISSING DATA. IT IS INVISIBLE WORK.</h2>
+                    <h2 id="invisible-work">THE FAILURE MODE IS NOT MISSING DATA. IT IS INVISIBLE WORK.</h2>
                     <p>Hardware repair creates a dense chain of small decisions. A device is received with a reported symptom. A technician must reproduce the fault, inspect the hardware, record a diagnosis, estimate parts and labor, wait for approval, perform the repair, measure the result, complete quality control, and hand the device back.</p>
                     <p>A conventional order table can store all of those fields. It still does not guarantee that the next action happens. When responsibility lives in chat threads or personal memory, an order can be technically present in the system while operationally forgotten. The customer asks for an update, the front desk asks the technician, and the technician reconstructs context from messages and bench notes.</p>
                     <p>Across two physical labs handling both individual customer devices and B2B batches, that coordination pattern quickly becomes the bottleneck. The problem is not simply data entry. The problem is deciding which work deserves attention now.</p>
@@ -120,7 +131,7 @@ main_class: "journal-article"
                 </figure>
 
                 <section>
-                    <h2>THE QUEUE IS A DECISION SURFACE.</h2>
+                    <h2 id="queue-decision-surface">THE QUEUE IS A DECISION SURFACE.</h2>
                     <p>A queue is more than a filtered list of orders. It is a decision surface that ranks work using operational meaning. An effective repair queue should answer five questions without requiring a meeting:</p>
                     <ul>
                         <li>Which devices require action now?</li>
@@ -133,21 +144,21 @@ main_class: "journal-article"
                 </section>
 
                 <section>
-                    <h2>EXPLICIT STATES CREATE A SHARED LANGUAGE.</h2>
+                    <h2 id="explicit-states">EXPLICIT STATES CREATE A SHARED LANGUAGE.</h2>
                     <p>FIXORY Lab uses a controlled state-machine workflow. The value is not a particular state count—it is that front desk staff, technicians, quality control, and customers interpret progress through the same canonical model.</p>
                     <p>Each state represents a meaningful operational condition, not a decorative label. Transitions can require an assigned technician, customer approval, parts allocation, a diagnostic result, a completed checklist, or a quality-control measurement. Exception paths make waiting visible rather than allowing a stalled device to look like active work.</p>
                     <p>The public tracking experience can then translate internal technical states into language customers understand. Internal detail stays protected, while progress remains transparent. One state machine supports both audiences without exposing customer data or financial information.</p>
                 </section>
 
                 <section>
-                    <h2>SLA CONTROL STARTS BEFORE A DEADLINE IS MISSED.</h2>
+                    <h2 id="sla-control">SLA CONTROL STARTS BEFORE A DEADLINE IS MISSED.</h2>
                     <p>A useful SLA system does not merely report late cases. It changes priority while there is still time to act. That requires clocks to be attached to workflow conditions, not just to a generic order creation date.</p>
                     <p>The queue can distinguish work that is actively being repaired from time spent waiting for customer approval, a replacement component, or another dependency. This prevents a single “age” number from hiding the real reason for delay. Warning thresholds then surface risk before breach, giving the team a chance to reassign work, contact the customer, or resolve a blocker.</p>
                     <p>Connecting SLA timers directly to explicit workflow states and timestamps ensures the team sees risk early—and any turnaround metric remains grounded in consistent operational events rather than ambiguous order creation dates.</p>
                 </section>
 
                 <section>
-                    <h2>DIAGNOSTICS AND QC MUST BE PART OF THE WORKFLOW.</h2>
+                    <h2 id="diagnostics-and-qc">DIAGNOSTICS AND QC MUST BE PART OF THE WORKFLOW.</h2>
                     <p>Repair completion should not mean that a technician changed a component and clicked “Done.” For gaming mice and mechanical keyboards, the acceptance criteria may include switch behavior, key chatter, scrolling stability, connectivity, polling consistency, or repeated input tests.</p>
                     <p>Measurements become stronger evidence when they are attached to the device, the repair state, and the responsible action. Parts consumption should follow the same principle. A component issued to an order belongs to the technical history of that device, not to a separate inventory note that must be reconciled later.</p>
                     <p>This is the broader reason queue-first architecture matters: it connects action, evidence, parts, ownership, and time around one moving unit of work.</p>
@@ -170,6 +181,17 @@ main_class: "journal-article"
                     <p>The most important result of a queue-first system is not another dashboard. It is a shared answer to “what needs attention next?” Devices remain visible, responsibilities remain explicit, and delays become conditions the team can act on rather than surprises discovered through customer follow-up.</p>
                     <p>That pattern is transferable. Any service operation with incoming cases, specialist work, dependencies, deadlines, and proof of completion can benefit from the same architecture. The exact states will differ. The need to convert passive records into owned work does not.</p>
                 </section>
+
+                <aside class="journal-author-box" aria-label="About the author">
+                    <span class="journal-author-label">About the Author</span>
+                    <span class="journal-author-name">Lợi Mai Công Trung · gndme</span>
+                    <p class="journal-author-bio">Independent systems architect and founder in Ho Chi Minh City (Computer Science background, UIT – VNUHCM), operating FIXORY Lab and TUCTAC Studio on custom operational software.</p>
+                    <p class="journal-author-bio" lang="vi">Tác giả: <strong>Lợi Mai Công Trung (gndme)</strong> — trực tiếp thiết kế và vận hành hệ thống FIXORY Lab (2 cơ sở tại TP.HCM) và TUCTAC Studio.</p>
+                    <div class="journal-author-links">
+                        <a href="../../about.html">About &amp; Biography →</a>
+                        <a href="https://github.com/gndme" target="_blank" rel="noopener noreferrer">github.com/gndme ↗</a>
+                    </div>
+                </aside>
 
                 <aside class="journal-related" aria-label="Related reading">
                     <div><div class="case-eyebrow">// RELATED CASE STUDY</div><strong>FIXORY Lab Repair Operating System</strong></div>

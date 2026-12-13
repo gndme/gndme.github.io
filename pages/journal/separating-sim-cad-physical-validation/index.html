@@ -1,0 +1,163 @@
+---
+layout: null
+permalink: "/journal/separating-sim-cad-physical-validation/"
+section: "journal"
+cursor_label: "JOURNAL"
+status_label: "BUILDER JOURNAL // ROBOTICS R&D"
+status_value: "PUBLISHED"
+main_class: "journal-article"
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Separating Simulation, CAD, and Physical Validation in Desktop Robotics | gndme</title>
+    <meta name="description" content="Engineering governance in Arsvix RPS-01 (github.com/gndme/RPS-01): why code simulation, scripted CAD checks, and physical bench validation must remain strictly separated.">
+    <meta name="robots" content="index,follow,max-image-preview:large">
+    <link rel="canonical" href="https://gndme.github.io/journal/separating-sim-cad-physical-validation/">
+    <meta property="og:title" content="Separating Simulation, CAD, and Physical Validation in Desktop Robotics">
+    <meta property="og:description" content="How RPS-01 separates Three.js/SciPy kinematics, OpenCV calibration, and SOLIDWORKS CAD checks from physical bench validation.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://gndme.github.io/journal/separating-sim-cad-physical-validation/">
+    <meta property="og:site_name" content="gndme">
+    <meta property="og:image" content="https://gndme.github.io/assets/images/og-gndme.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="gndme — Lợi Mai Công Trung | Business Operating Systems & Brand Engineering">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Separating Simulation, CAD, and Physical Validation in Desktop Robotics">
+    <meta name="twitter:description" content="Why simulation, CAD checks, and physical bench testing are kept strictly separated in Arsvix RPS-01.">
+    <meta name="twitter:image" content="https://gndme.github.io/assets/images/og-gndme.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../styles/style.css?v=7.3.0">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "TechArticle",
+          "@id": "https://gndme.github.io/journal/separating-sim-cad-physical-validation/#article",
+          "headline": "Separating Simulation, CAD, and Physical Validation in Desktop Robotics",
+          "url": "https://gndme.github.io/journal/separating-sim-cad-physical-validation/",
+          "mainEntityOfPage": "https://gndme.github.io/journal/separating-sim-cad-physical-validation/",
+          "description": "Engineering governance in Arsvix RPS-01: separating Three.js/SciPy kinematics and OpenCV vision simulation, scripted SOLIDWORKS CAD verification, and physical bench validation.",
+          "datePublished": "2026",
+          "dateModified": "2026",
+          "articleSection": "Robotics R&D",
+          "keywords": ["6-DOF robotics", "RPS-01", "Damped Least Squares IK", "OpenCV ArUco", "SOLIDWORKS automation", "Arsvix Robotics"],
+          "author": { "@id": "https://gndme.github.io/#person" },
+          "publisher": { "@id": "https://gndme.github.io/#person" },
+          "isPartOf": { "@id": "https://gndme.github.io/#website" }
+        },
+        {
+          "@type": "Person",
+          "@id": "https://gndme.github.io/#person",
+          "name": "Lợi Mai Công Trung",
+          "alternateName": ["gndme", "TrungLMC", "Loi Mai Cong Trung"],
+          "url": "https://gndme.github.io/about.html",
+          "sameAs": ["https://github.com/gndme", "https://www.facebook.com/j73117"]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://gndme.github.io/journal/separating-sim-cad-physical-validation/#breadcrumb",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://gndme.github.io/" },
+            { "@type": "ListItem", "position": 2, "name": "Journal", "item": "https://gndme.github.io/journal.html" },
+            { "@type": "ListItem", "position": 3, "name": "Simulation, CAD & Physical Validation", "item": "https://gndme.github.io/journal/separating-sim-cad-physical-validation/" }
+          ]
+        }
+      ]
+    }
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+</head>
+<body>
+    {% include site-shell-start.html %}
+
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+                <ol><li><a href="/">Home</a></li><li><a href="../../journal.html">Journal</a></li><li aria-current="page">Simulation, CAD &amp; Physical Validation</li></ol>
+            </nav>
+
+            <header class="journal-article-header">
+                <div class="case-eyebrow">// ROBOTICS R&amp;D · ARSVIX RPS-01</div>
+                <h1>SEPARATING SIMULATION, CAD, AND PHYSICAL VALIDATION IN DESKTOP ROBOTICS.</h1>
+                <p class="journal-article-dek">In hardware R&amp;D, passing an inverse-kinematics solver test or a zero-collision CAD check does not mean a physical arm is ready. Keeping verification tiers strictly separated prevents hidden bench failures.</p>
+                <div class="journal-meta">
+                    <span>By <strong>Lợi Mai Công Trung (gndme)</strong></span>
+                    <span>Published <time datetime="2026">2026</time></span>
+                </div>
+            </header>
+
+            <article class="journal-body">
+                <section class="journal-answer" aria-labelledby="robotics-answer">
+                    <div class="case-eyebrow">// DIRECT ANSWER</div>
+                    <h2 id="robotics-answer">HOW SHOULD VERIFICATION BE STRUCTURED IN PRE-PROTOTYPE ROBOTICS?</h2>
+                    <p>In the open repository <code>github.com/gndme/RPS-01</code>, engineering progress is divided into three non-overlapping gates: <strong>Code &amp; Simulation Verified</strong> (kinematics and vision math), <strong>CAD Verified</strong> (parametric geometry and collision checks), and <strong>Physically Validated</strong> (benchtop assembly, repeatability, and safety-gated testing). Passing one tier never counts as proof for the next.</p>
+                </section>
+
+                <nav class="journal-toc" aria-label="On this page">
+                    <div class="journal-toc-title">On This Page</div>
+                    <ol>
+                        <li><a href="#why-tiers-matter">Why Blurring Verification Tiers Is Dangerous</a></li>
+                        <li><a href="#tier-1-sim">Tier 1: Code &amp; Simulation Verified</a></li>
+                        <li><a href="#tier-2-cad">Tier 2: Scripted CAD Verified</a></li>
+                        <li><a href="#tier-3-physical">Tier 3: Physical &amp; Safety-Gated Milestones</a></li>
+                    </ol>
+                </nav>
+
+                <section>
+                    <h2 id="why-tiers-matter">WHY BLURRING VERIFICATION TIERS IS DANGEROUS.</h2>
+                    <p><code>RPS-01</code> (Arsvix Robotics) is an R&amp;D project developing a modular 6-DOF desktop robotic arm with a standardized quick-change wrist flange at joint J6, paired with Eye-to-Hand computer vision for small-part handling and surface finishing.</p>
+                    <p>Early-stage hardware projects often fail when teams treat a clean 3D simulation or a passing CAD rebuild as proof that physical hardware works. Real-world 3D-printed tolerances, actuator backlash, camera lens distortion, and enclosure safety constraints cannot be proven in software alone.</p>
+                </section>
+
+                <section>
+                    <h2 id="tier-1-sim">TIER 1: CODE &amp; SIMULATION VERIFIED.</h2>
+                    <p>Before cutting or printing parts, the mathematical and software interfaces are verified independently:</p>
+                    <ul>
+                        <li><strong>6-DOF Kinematics &amp; 3D Web Simulator:</strong> A browser simulator built with Three.js renders the 6-axis arm, J6 wrist flange, gripper, virtual conveyor, and Eye-to-Hand camera with forward-kinematics joint controls. Underneath, a Python/SciPy 6×6 Damped Least Squares inverse-kinematics solver passes 6/6 FK→IK→FK convergence checks in simulation.</li>
+                        <li><strong>Planar Vision Calibration:</strong> An Eye-to-Hand calibration module uses 4 ArUco fiducial markers (<code>DICT_4X4_50</code>) and OpenCV <code>findHomography</code> to map 2D image pixels into physical robot coordinates (mm), behind a swappable object detector interface.</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2 id="tier-2-cad">TIER 2: SCRIPTED CAD VERIFIED.</h2>
+                    <p>Mechanical parts for the quick-change wrist flange and calibration probe are generated programmatically via SOLIDWORKS COM Automation rather than ad-hoc manual clicks alone. Independent verification scripts inspect the resulting native parts and assemblies to confirm zero rebuild errors, single solid bodies per part, and zero geometric collisions.</p>
+                    <p>Crucially, this tier is labeled <strong>CAD Verified</strong>—it proves geometric fit in nominal coordinates, not mechanical load capacity under real actuators.</p>
+                </section>
+
+                <section>
+                    <h2 id="tier-3-physical">TIER 3: PHYSICAL &amp; SAFETY-GATED MILESTONES.</h2>
+                    <p>Physical validation remains explicitly separated as upcoming work:</p>
+                    <ol>
+                        <li>Run tolerance test prints and assemble the benchtop frame with actuators and drivers for dry-run repeatability checks.</li>
+                        <li>Connect the live webcam and J6 calibration probe to measure real camera-to-probe positioning error on the bench.</li>
+                        <li>Keep enclosure and exhaust safety validation strictly gated prior to any live surface-finishing or solvent tests.</li>
+                    </ol>
+                </section>
+
+                <aside class="journal-author-box" aria-label="About the author">
+                    <span class="journal-author-label">About the Author</span>
+                    <span class="journal-author-name">Lợi Mai Công Trung · gndme</span>
+                    <p class="journal-author-bio">Independent systems architect and founder in Ho Chi Minh City (Computer Science background, UIT – VNUHCM), building operational software and modular robotics R&amp;D.</p>
+                    <p class="journal-author-bio" lang="vi">Tác giả: <strong>Lợi Mai Công Trung (gndme)</strong> — trực tiếp nghiên cứu R&amp;D robot để bàn 6 bậc tự do (Arsvix RPS-01) và kiến trúc hệ thống phần mềm thực tế tại TP.HCM.</p>
+                    <div class="journal-author-links">
+                        <a href="../../about.html">About &amp; Biography →</a>
+                        <a href="https://github.com/gndme/RPS-01" target="_blank" rel="noopener noreferrer">github.com/gndme/RPS-01 ↗</a>
+                    </div>
+                </aside>
+
+                <aside class="journal-related" aria-label="Related reading">
+                    <div><div class="case-eyebrow">// RELATED VENTURE</div><strong>Arsvix Robotics (RPS-01)</strong></div>
+                    <a href="../../brands/arsvix/">VIEW BRAND PROFILE →</a>
+                    <a href="https://github.com/gndme/RPS-01" target="_blank" rel="noopener noreferrer">OPEN GITHUB REPO ↗</a>
+                </aside>
+            </article>
+
+    {% include site-shell-end.html %}
+</body>
+</html>

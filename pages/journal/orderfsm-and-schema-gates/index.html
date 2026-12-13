@@ -1,0 +1,174 @@
+---
+layout: null
+permalink: "/journal/orderfsm-and-schema-gates/"
+section: "journal"
+cursor_label: "JOURNAL"
+status_label: "BUILDER JOURNAL // COMMERCE ARCHITECTURE"
+status_value: "PUBLISHED"
+main_class: "journal-article"
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OrderFSM &amp; Pre-Deploy Schema Gates in Multi-Currency D2C | gndme</title>
+    <meta name="description" content="How gndme (Lợi Mai Công Trung) prevents invalid order transitions, drop overselling, and production schema regressions at TUCTAC Studio using OrderFSM and a 4-gate deploy pipeline.">
+    <meta name="robots" content="index,follow,max-image-preview:large">
+    <link rel="canonical" href="https://gndme.github.io/journal/orderfsm-and-schema-gates/">
+    <meta property="og:title" content="OrderFSM &amp; Pre-Deploy Schema Gates in Multi-Currency D2C">
+    <meta property="og:description" content="Centralized order state machines, 15-minute checkout holds, and pre-deploy PostgreSQL schema validation at TUCTAC Studio.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://gndme.github.io/journal/orderfsm-and-schema-gates/">
+    <meta property="og:site_name" content="gndme">
+    <meta property="og:image" content="https://gndme.github.io/assets/images/og-gndme.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="gndme — Lợi Mai Công Trung | Business Operating Systems & Brand Engineering">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="OrderFSM &amp; Pre-Deploy Schema Gates in Multi-Currency D2C">
+    <meta name="twitter:description" content="Centralized order state machines, 15-minute checkout holds, and pre-deploy PostgreSQL schema validation at TUCTAC Studio.">
+    <meta name="twitter:image" content="https://gndme.github.io/assets/images/og-gndme.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../styles/style.css?v=7.3.0">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "TechArticle",
+          "@id": "https://gndme.github.io/journal/orderfsm-and-schema-gates/#article",
+          "headline": "OrderFSM & Pre-Deploy Schema Gates in Multi-Currency D2C",
+          "url": "https://gndme.github.io/journal/orderfsm-and-schema-gates/",
+          "mainEntityOfPage": "https://gndme.github.io/journal/orderfsm-and-schema-gates/",
+          "description": "How TUCTAC Studio prevents invalid order transitions, drop overselling, and production schema regressions using OrderFSM and a 4-gate deploy pipeline.",
+          "image": "https://gndme.github.io/assets/images/case-studies/tuctac-studio/public-storefront.webp",
+          "datePublished": "2026",
+          "dateModified": "2026",
+          "articleSection": "Commerce Architecture",
+          "keywords": ["OrderFSM", "finite state machine", "multi-currency checkout", "schema validation", "TUCTAC Studio"],
+          "author": { "@id": "https://gndme.github.io/#person" },
+          "publisher": { "@id": "https://gndme.github.io/#person" },
+          "about": { "@id": "https://tuctac.net/#organization" },
+          "isPartOf": { "@id": "https://gndme.github.io/#website" }
+        },
+        {
+          "@type": "Person",
+          "@id": "https://gndme.github.io/#person",
+          "name": "Lợi Mai Công Trung",
+          "alternateName": ["gndme", "TrungLMC", "Loi Mai Cong Trung"],
+          "url": "https://gndme.github.io/about.html",
+          "sameAs": ["https://github.com/gndme", "https://www.facebook.com/j73117"]
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://tuctac.net/#organization",
+          "name": "TUCTAC Studio",
+          "url": "https://tuctac.net"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://gndme.github.io/journal/orderfsm-and-schema-gates/#breadcrumb",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://gndme.github.io/" },
+            { "@type": "ListItem", "position": 2, "name": "Journal", "item": "https://gndme.github.io/journal.html" },
+            { "@type": "ListItem", "position": 3, "name": "OrderFSM & Schema Gates", "item": "https://gndme.github.io/journal/orderfsm-and-schema-gates/" }
+          ]
+        }
+      ]
+    }
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+</head>
+<body>
+    {% include site-shell-start.html %}
+
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+                <ol><li><a href="/">Home</a></li><li><a href="../../journal.html">Journal</a></li><li aria-current="page">OrderFSM &amp; Schema Gates</li></ol>
+            </nav>
+
+            <header class="journal-article-header">
+                <div class="case-eyebrow">// COMMERCE ARCHITECTURE · TUCTAC STUDIO</div>
+                <h1>ORDERFSM &amp; PRE-DEPLOY SCHEMA GATES IN MULTI-CURRENCY D2C.</h1>
+                <p class="journal-article-dek">Running an independent collectible studio since 2020 taught us that scarce-drop checkout and multi-year PostgreSQL order history break silently unless state transitions and schema compatibility are enforced automatically.</p>
+                <div class="journal-meta">
+                    <span>By <strong>Lợi Mai Công Trung (gndme)</strong></span>
+                    <span>Published <time datetime="2026">2026</time></span>
+                </div>
+            </header>
+
+            <article class="journal-body">
+                <section class="journal-answer" aria-labelledby="orderfsm-answer">
+                    <div class="case-eyebrow">// DIRECT ANSWER</div>
+                    <h2 id="orderfsm-answer">HOW DO YOU KEEP MULTI-CURRENCY D2C ORDERS SAFE IN PRODUCTION?</h2>
+                    <p>At TUCTAC Studio (<code>tuctac.net</code>), every order moves through a centralized finite state machine (<code>OrderFSM</code>) that rejects invalid transitions with HTTP 409 Conflict, pairs with server-authoritative VND/USD pricing and a 15-minute checkout hold, and is protected by a 4-gate deployment pipeline that validates live PostgreSQL order records against Pydantic schemas before any release restarts production.</p>
+                </section>
+
+                <nav class="journal-toc" aria-label="On this page">
+                    <div class="journal-toc-title">On This Page</div>
+                    <ol>
+                        <li><a href="#why-generic-checkout-breaks">Why Generic Storefronts Break on Limited Drops</a></li>
+                        <li><a href="#orderfsm-transitions">Centralizing Transitions with OrderFSM</a></li>
+                        <li><a href="#server-authoritative-checkout">Server-Authoritative Pricing &amp; 15-Minute Holds</a></li>
+                        <li><a href="#four-gate-deploy">The 4-Gate Pre-Deploy Schema Pipeline</a></li>
+                    </ol>
+                </nav>
+
+                <section>
+                    <h2 id="why-generic-checkout-breaks">WHY GENERIC STOREFRONTS BREAK ON LIMITED DROPS.</h2>
+                    <p>TUCTAC Studio designs, casts in resin, and tailors wired soft goods for 1/12 scale collectible figures—serving collectors in Vietnam (VND) and internationally (USD) since 2020. Unlike standard retail catalogs, a single studio catalog mixes In-Stock items with Pre-Order releases, multiple payment rails (QR bank transfer with receipt upload, PayPal, and Stripe), and multi-year legacy order records.</p>
+                    <p>When order status is just a mutable string column and pricing is trusted from the client cart, two failure modes appear quickly: overselling during checkout spikes and breaking old order pages when new backend code deploys.</p>
+                </section>
+
+                <section>
+                    <h2 id="orderfsm-transitions">CENTRALIZING TRANSITIONS WITH ORDERFSM.</h2>
+                    <p>Instead of scattering status updates across individual API endpoints, TUCTAC Studio routes every state change through a centralized <code>OrderFSM</code> service covering canonical lifecycle states: <code>New → Confirmed → Packing → Shipping → Completed</code>, alongside controlled exception paths (<code>Cancelled</code> and <code>Refunded</code>).</p>
+                    <ul>
+                        <li><strong>Strict transition guards:</strong> Any request attempting an illegal state jump returns <code>HTTP 409 Conflict</code> instead of silently corrupting fulfillment state.</li>
+                        <li><strong>Legacy normalization:</strong> Older order statuses from earlier iterations are normalized centrally so historical records remain operable without manual database surgery.</li>
+                        <li><strong>Auditability:</strong> Role-based actions across admin, sales, warehouse, and marketing workspaces emit structured entries into Audit Logs.</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2 id="server-authoritative-checkout">SERVER-AUTHORITATIVE PRICING &amp; 15-MINUTE HOLDS.</h2>
+                    <p>Multi-currency commerce cannot rely on browser-computed totals. Dedicated backend services (<code>CurrencyResolver</code>, <code>PricingService</code>, and <code>MarketResolver</code>) compute VND and USD prices and country-aware shipping on the server.</p>
+                    <p>At checkout, a server-synchronized <strong>15-minute session countdown</strong> reserves stock while the customer completes QR transfer, PayPal, or Stripe payment. Public order tracking remains accessible to guests while masking personally identifiable information (PII) on the server.</p>
+                </section>
+
+                <section>
+                    <h2 id="four-gate-deploy">THE 4-GATE PRE-DEPLOY SCHEMA PIPELINE.</h2>
+                    <p>When a studio operates continuously across multiple years, live PostgreSQL tables accumulate polymorphic legacy records. Changing a Pydantic response model without checking historical rows can break production views immediately after restart.</p>
+                    <p>Every TUCTAC production release therefore runs through a 4-gate deployment script:</p>
+                    <ol>
+                        <li><strong>Gate 1 — Build Verification:</strong> Confirm both Next.js apps (storefront and operations console) compile cleanly.</li>
+                        <li><strong>Gate 2 — Live Schema Compatibility:</strong> Scan and validate live PostgreSQL order records against the target Pydantic schemas to guarantee backward compatibility before touching running processes.</li>
+                        <li><strong>Gate 3 — Revenue-Path Smoke Tests:</strong> Verify core storefront and checkout routes respond as expected.</li>
+                        <li><strong>Gate 4 — Atomic Deploy &amp; Health Check:</strong> Switch the release, synchronize permissions, restart services, and verify post-restart health.</li>
+                    </ol>
+                </section>
+
+                <aside class="journal-author-box" aria-label="About the author">
+                    <span class="journal-author-label">About the Author</span>
+                    <span class="journal-author-name">Lợi Mai Công Trung · gndme</span>
+                    <p class="journal-author-bio">Independent systems architect and founder in Ho Chi Minh City (Computer Science background, UIT – VNUHCM), operating TUCTAC Studio and FIXORY Lab on custom operational software.</p>
+                    <p class="journal-author-bio" lang="vi">Tác giả: <strong>Lợi Mai Công Trung (gndme)</strong> — trực tiếp thiết kế kiến trúc phần mềm và vận hành hệ thống sản xuất, thương mại và sửa chữa tại TP.HCM.</p>
+                    <div class="journal-author-links">
+                        <a href="../../about.html">About &amp; Biography →</a>
+                        <a href="https://github.com/gndme" target="_blank" rel="noopener noreferrer">github.com/gndme ↗</a>
+                    </div>
+                </aside>
+
+                <aside class="journal-related" aria-label="Related reading">
+                    <div><div class="case-eyebrow">// RELATED CASE STUDY</div><strong>TUCTAC Studio Commerce &amp; Studio OS</strong></div>
+                    <a href="../../case-studies/tuctac-studio/">VIEW CASE STUDY →</a>
+                    <a href="../separating-sim-cad-physical-validation/">READ ROBOTICS VALIDATION NOTE →</a>
+                </aside>
+            </article>
+
+    {% include site-shell-end.html %}
+</body>
+</html>
