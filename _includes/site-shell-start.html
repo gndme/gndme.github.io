@@ -1,31 +1,9 @@
 <a href="#main-content" class="skip-link">Skip to content</a>
 
-<div id="cursor" class="custom-cursor" aria-hidden="true">
-    <div class="cursor-crosshair"></div>
-    <div class="cursor-label">{{ page.cursor_label | default: "gndme" }}</div>
-</div>
-
-<div class="tech-grid" aria-hidden="true"></div>
-<div class="ambient-spotlight" aria-hidden="true"></div>
-
-<header class="site-header">
-    <div class="site-header-inner">
-        <div class="header-brand">
-            <a href="/" class="brand-logo">gndme</a>
-            {% if page.status_label %}
-            <span class="header-status-pill">
-                <span class="status-dot{% if page.status_tone %} status-dot--{{ page.status_tone }}{% endif %}"></span>
-                <span>{{ page.status_label }}</span>
-                {% if page.status_value %}
-                <span class="status-separator">·</span>
-                <span class="status-badge">{{ page.status_value }}</span>
-                {% endif %}
-            </span>
-            {% endif %}
-        </div>
-
+<div class="container">
+    <header class="site-header">
+        <a href="/" class="brand-logo">gndme</a>
         <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
-
         <nav class="primary-nav" aria-label="Primary navigation">
             <a href="/brands.html" class="nav-link{% if page.section == 'brands' %} active{% endif %}">Brands</a>
             <a href="/case-studies.html" class="nav-link{% if page.section == 'case-studies' %} active{% endif %}">Case Studies</a>
@@ -33,8 +11,6 @@
             <a href="/about.html" class="nav-link{% if page.section == 'about' %} active{% endif %}">About</a>
             <a href="https://github.com/gndme" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub ↗</a>
         </nav>
-    </div>
-</header>
+    </header>
 
-<div class="container">
     <main id="main-content"{% if page.main_class %} class="{{ page.main_class }}"{% endif %}>
