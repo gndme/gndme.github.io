@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="{{ page.lang | default: 'en' }}">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +7,11 @@
     <meta name="description" content="{{ page.description | escape }}">
     <meta name="robots" content="index,follow,max-image-preview:large">
     <link rel="canonical" href="{{ site.url }}{{ page.permalink }}">
+    {% if page.alt_en and page.alt_vi %}
+    <link rel="alternate" hreflang="en" href="{{ site.url }}{{ page.alt_en }}">
+    <link rel="alternate" hreflang="vi" href="{{ site.url }}{{ page.alt_vi }}">
+    <link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ page.alt_en }}">
+    {% endif %}
     <meta property="og:title" content="{{ page.title | escape }}">
     <meta property="og:description" content="{{ page.description | escape }}">
     <meta property="og:type" content="article">
@@ -23,7 +28,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/styles/style.css?v=7.4.2">
+    <link rel="stylesheet" href="/styles/style.css?v=7.4.3">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -31,6 +36,7 @@
         {
           "@type": "TechArticle",
           "@id": "{{ site.url }}{{ page.permalink }}#article",
+          "inLanguage": {{ page.lang | default: "en" | jsonify }},
           "headline": {{ page.title | jsonify }},
           "url": {{ site.url | append: page.permalink | jsonify }},
           "mainEntityOfPage": {{ site.url | append: page.permalink | jsonify }},
@@ -97,15 +103,24 @@
                 <h1>{{ page.headline | default: page.title }}</h1>
                 {% if page.dek %}<p class="journal-article-dek">{{ page.dek }}</p>{% endif %}
                 <div class="journal-meta">
-                    <span>By <strong>Lợi Mai Công Trung (gndme)</strong></span>
-                    <span>Published <time datetime="{{ page.date_published | default: '2026' }}">{{ page.date_published | default: '2026' }}</time></span>
+                    <span>{% if page.lang == "vi" %}Tác giả{% else %}By{% endif %} <strong>Lợi Mai Công Trung (gndme)</strong></span>
+                    <span>{% if page.lang == "vi" %}Xuất bản{% else %}Published{% endif %} <time datetime="{{ page.date_published | default: '2026' }}">{{ page.date_published | default: '2026' }}</time></span>
+                    {% if page.alt_en and page.alt_vi %}
+                    <span class="lang-switch" aria-label="Language switcher">
+                        {% if page.lang == "vi" %}
+                        <a href="{{ page.alt_en }}">EN</a><span class="is-current" aria-current="true">VI</span>
+                        {% else %}
+                        <span class="is-current" aria-current="true">EN</span><a href="{{ page.alt_vi }}">VI</a>
+                        {% endif %}
+                    </span>
+                    {% endif %}
                 </div>
             </header>
 
             <article class="journal-body">
                 {% if page.direct_answer %}
                 <section class="journal-answer" aria-labelledby="direct-answer">
-                    <div class="case-eyebrow">// DIRECT ANSWER</div>
+                    <div class="case-eyebrow">{% if page.lang == "vi" %}// TÓM TẮT NHANH{% else %}// DIRECT ANSWER{% endif %}</div>
                     <h2 id="direct-answer">{{ page.direct_answer_heading }}</h2>
                     <p>{{ page.direct_answer }}</p>
                 </section>
@@ -113,7 +128,7 @@
 
                 {% if page.toc %}
                 <nav class="journal-toc" aria-label="On this page">
-                    <div class="journal-toc-title">On This Page</div>
+                    <div class="journal-toc-title">{% if page.lang == "vi" %}Mục lục{% else %}On This Page{% endif %}</div>
                     <ol>
                         {% for item in page.toc %}
                         <li><a href="#{{ item.id }}">{{ item.label }}</a></li>
@@ -126,7 +141,7 @@
 
                 {% if page.faq %}
                 <section id="faq" aria-labelledby="faq-heading" style="margin-top: var(--space-64);">
-                    <h2 id="faq-heading">FREQUENTLY ASKED QUESTIONS.</h2>
+                    <h2 id="faq-heading">{% if page.lang == "vi" %}CÂU HỎI THƯỜNG GẶP.{% else %}FREQUENTLY ASKED QUESTIONS.{% endif %}</h2>
                     <div class="journal-faq-list">
                         {% for item in page.faq %}
                         <div class="journal-faq-item">
@@ -139,9 +154,9 @@
                 {% endif %}
 
                 <aside class="journal-author-box" aria-label="About the author">
-                    <span class="journal-author-label">About the Author</span>
+                    <span class="journal-author-label">{% if page.lang == "vi" %}Tác giả{% else %}About the Author{% endif %}</span>
                     <span class="journal-author-name">Lợi Mai Công Trung · gndme</span>
-                    <p class="journal-author-bio">{{ page.author_bio | default: "Independent systems architect and founder in Ho Chi Minh City (Computer Science background, UIT – VNUHCM), building production operating systems with Python, FastAPI, PostgreSQL, and Next.js." }}</p>
+                    <p class="journal-author-bio">{{ page.author_bio | default: "Technical Founder & Operator in Ho Chi Minh City (Computer Science background, UIT – VNUHCM), building production operating systems with Python, FastAPI, PostgreSQL, and Next.js." }}</p>
                     <p class="journal-author-bio" lang="vi">{{ page.author_vi | default: "Tác giả: <strong>Lợi Mai Công Trung (gndme)</strong> — trực tiếp thiết kế kiến trúc phần mềm và vận hành hệ thống sản xuất, thương mại và sửa chữa tại TP.HCM." }}</p>
                     <div class="journal-author-links">
                         <a href="/about.html">About &amp; Biography →</a>

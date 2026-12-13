@@ -2641,6 +2641,56 @@ button:focus-visible {
     margin: 0;
 }
 
+.lang-switch {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 2px;
+    border: 1px solid var(--border-subtle);
+    border-radius: 6px;
+    background: var(--surface-100);
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+}
+
+.lang-switch a,
+.lang-switch .is-current {
+    padding: 2px 8px;
+    border-radius: 4px;
+    text-decoration: none;
+    color: var(--text-mid);
+}
+
+.lang-switch .is-current {
+    background: var(--text-100);
+    color: #FFFFFF;
+    font-weight: 600;
+}
+
+.lang-switch a:hover {
+    color: var(--text-100);
+    background: var(--surface-200);
+}
+
+.journal-card-links {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.journal-card-link {
+    text-decoration: none;
+    color: var(--text-100);
+}
+
+.journal-card-link:hover {
+    text-decoration: underline;
+}
+
+.journal-card-link--muted {
+    color: var(--text-mid);
+}
+
 /* Responsive */
 @media (max-width: 900px) {
     .header-status-pill {

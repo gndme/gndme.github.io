@@ -1,6 +1,6 @@
 # gndme — Lợi Mai Công Trung
 
-> Lợi Mai Công Trung, known online as **gndme** (`TrungLMC`), is a Vietnamese independent systems architect and brand founder with a Computer Science background at the University of Information Technology - VNUHCM (UIT), based in Ho Chi Minh City. He operates revenue-generating brands (`FIXORY Lab`, `TUCTAC Studio`), builds product/brand ventures (`Arsvix Robotics RPS-01`, `VEXA`), and architects client production operating systems (`TÂN THANH DUNG`, `TT25 Investment Consulting`).
+> Lợi Mai Công Trung, known online as **gndme** (`TrungLMC`), is a Vietnamese Technical Founder & Operator with a Computer Science background at the University of Information Technology - VNUHCM (UIT), based in Ho Chi Minh City. He operates revenue-generating brands (`FIXORY Lab`, `TUCTAC Studio`), builds product/brand ventures (`Arsvix Robotics RPS-01`, `VEXA`), and architects client production operating systems (`TÂN THANH DUNG`, `TT25 Investment Consulting`).
 
 ## Identity & Profile
 
@@ -27,6 +27,8 @@
 ## Engineering Journal
 
 - [Builder Journal](https://gndme.github.io/journal.html): Notes on Business OS architecture, commerce state machines, robotics validation, and hardware repair.
+- [The New-Generation Founder: Running Multi-Brand Operations with Systems & AI Leverage](https://gndme.github.io/journal/new-generation-technical-founder/): Flagship essay on how one Technical Founder & Operator replaces a 10-person back office with systems thinking and AI leverage at FIXORY Lab & TUCTAC Studio.
+- [Người chủ thế hệ mới: Vận hành đa thương hiệu bằng Tư duy hệ thống & Đòn bẩy AI](https://gndme.github.io/journal/vi/nguoi-chu-the-he-moi/): Bản tiếng Việt về mô hình Technical Founder & Operator dùng hệ điều hành tự xây và đòn bẩy AI để vận hành FIXORY Lab và TUCTAC Studio.
 - [SEO, GEO & AEO for D2C & Local Service Brands](https://gndme.github.io/journal/d2c-seo-geo-aeo-ssg-jsonld-llmstxt/): Programmatic SSG knowledge hubs (250 pages at FIXORY Lab), Product/Offer JSON-LD, and llms.txt for D2C & local operations.
 - [Preventing Overselling in Limited-Drop D2C with 15-Minute Checkout Holds](https://gndme.github.io/journal/prevent-overselling-15-minute-checkout-hold-postgresql/): PostgreSQL SELECT FOR UPDATE row locks and 15-minute checkout holds in FastAPI, backed by TUCTAC Studio & FIXORY Lab.
 - [Architecting Multi-Currency D2C Checkout (VND & USD) with Server-Authoritative Pricing](https://gndme.github.io/journal/multi-currency-d2c-checkout-vnd-usd-fastapi/): Unifying VND QR transfer and USD PayPal/Stripe with PII-masked public tracking, backed by TUCTAC Studio & FIXORY Lab.
