@@ -114,9 +114,9 @@ status_value: "PRODUCTION"
             </section>
 
             <dl class="case-facts" aria-label="Project facts">
-                <div><dt>GO-LIVE</dt><dd>29 March 2026</dd></div>
-                <div><dt>MARKET REACH</dt><dd>Registered collectors across 15 countries</dd></div>
-                <div><dt>COMMERCE RAILS</dt><dd>VND / VietQR · USD / PayPal</dd></div>
+                <div><dt>OPERATING SINCE</dt><dd>2022 · Production</dd></div>
+                <div><dt>MARKET REACH</dt><dd>Vietnam &amp; international collectors</dd></div>
+                <div><dt>COMMERCE RAILS</dt><dd>VND / VietQR · USD / PayPal / Stripe</dd></div>
                 <div><dt>OPERATING ROLES</dt><dd>4 role-based workspaces</dd></div>
             </dl>
 
@@ -220,10 +220,10 @@ status_value: "PRODUCTION"
                 <div class="case-list-panel">
                     <div class="case-list-label">PAYMENT &amp; LOGISTICS RAILS</div>
                     <ul>
-                        <li>Dynamic VietQR payment reference for ACB transfers</li>
-                        <li>USD checkout through PayPal for overseas collectors</li>
-                        <li>DHL Express Worldwide, FedEx, and GHTK fulfillment</li>
-                        <li>HS Code 9503.00.00 captured for international parcels</li>
+                        <li>Dynamic QR bank transfer for domestic VND orders</li>
+                        <li>USD checkout via PayPal and Stripe for overseas collectors</li>
+                        <li>Country-aware shipping calculation at checkout</li>
+                        <li>Server-side PII masking on public order tracking</li>
                     </ul>
                 </div>
             </section>
@@ -246,15 +246,15 @@ status_value: "PRODUCTION"
             </section>
 
             <section class="case-section case-outcome case-outcome--tuctac">
-                <div class="case-eyebrow">// 07. SYSTEM COVERAGE</div>
+                <div class="case-eyebrow">// 07. SYSTEM CONTROLS</div>
                 <h2>COLLECTOR EXPERIENCE AND STUDIO CONTROL—ONE PLATFORM.</h2>
                 <div class="case-outcome-grid case-outcome-grid--four">
-                    <div><strong>60%</strong><span>of registered collector accounts are international</span></div>
-                    <div><strong>0%</strong><span>overselling across limited drops, including peak launch demand</span></div>
-                    <div><strong>166</strong><span>orders handled in the April 2026 peak drop month</span></div>
-                    <div><strong>14d</strong><span>average pre-order lead time from deposit confirmation to QC</span></div>
+                    <div><strong>OrderFSM</strong><span>centralized state machine rejects invalid transitions with HTTP 409</span></div>
+                    <div><strong>15m Hold</strong><span>server-authoritative checkout countdown guards limited drops</span></div>
+                    <div><strong>4-Gate Deploy</strong><span>validates build, live order schemas, and checkout smoke tests</span></div>
+                    <div><strong>Kubelka-Munk</strong><span>offline-first studio paint mixer using K/S and CIELAB matching</span></div>
                 </div>
-                <p>Production data confirms that the Reservation Matrix kept scarce inventory controlled while the studio served a majority-international registered user base. Only portfolio-level operating aggregates are presented here; commercial and payment-detail data remain private.</p>
+                <p>Server-authoritative pricing, timed checkout holds, and pre-deploy schema validation keep scarce inventory controlled across domestic and international orders without exposing commercial or customer-level data.</p>
             </section>
 
             <section class="case-section case-section--split">

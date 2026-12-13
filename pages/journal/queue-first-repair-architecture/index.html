@@ -106,14 +106,14 @@ main_class: "journal-article"
                 <section class="journal-answer" aria-labelledby="queue-answer">
                     <div class="case-eyebrow">// DIRECT ANSWER</div>
                     <h2 id="queue-answer">WHAT IS QUEUE-FIRST REPAIR ARCHITECTURE?</h2>
-                    <p>Queue-first repair architecture organizes every device around the next required action instead of leaving orders as passive database records. At FIXORY Lab, each repair carries a technical state, accountable owner, SLA position, required evidence, and customer-facing progress—allowing two labs to coordinate more than 300 devices per month through a controlled 12-state workflow.</p>
+                    <p>Queue-first repair architecture organizes every device around the next required action instead of leaving orders as passive database records. At FIXORY Lab, each repair carries a technical state, accountable owner, SLA position, required evidence, and customer-facing progress—allowing two labs to coordinate daily intake through a controlled state-machine workflow.</p>
                 </section>
 
                 <section>
                     <h2>THE FAILURE MODE IS NOT MISSING DATA. IT IS INVISIBLE WORK.</h2>
                     <p>Hardware repair creates a dense chain of small decisions. A device is received with a reported symptom. A technician must reproduce the fault, inspect the hardware, record a diagnosis, estimate parts and labor, wait for approval, perform the repair, measure the result, complete quality control, and hand the device back.</p>
                     <p>A conventional order table can store all of those fields. It still does not guarantee that the next action happens. When responsibility lives in chat threads or personal memory, an order can be technically present in the system while operationally forgotten. The customer asks for an update, the front desk asks the technician, and the technician reconstructs context from messages and bench notes.</p>
-                    <p>At the scale of two physical labs and more than 300 premium devices per month, that coordination pattern becomes the bottleneck. The problem is not simply data entry. The problem is deciding which work deserves attention now.</p>
+                    <p>Across two physical labs handling both individual customer devices and B2B batches, that coordination pattern quickly becomes the bottleneck. The problem is not simply data entry. The problem is deciding which work deserves attention now.</p>
                 </section>
 
                 <figure class="journal-proof">
@@ -145,7 +145,7 @@ main_class: "journal-article"
                     <h2>SLA CONTROL STARTS BEFORE A DEADLINE IS MISSED.</h2>
                     <p>A useful SLA system does not merely report late cases. It changes priority while there is still time to act. That requires clocks to be attached to workflow conditions, not just to a generic order creation date.</p>
                     <p>The queue can distinguish work that is actively being repaired from time spent waiting for customer approval, a replacement component, or another dependency. This prevents a single “age” number from hiding the real reason for delay. Warning thresholds then surface risk before breach, giving the team a chance to reassign work, contact the customer, or resolve a blocker.</p>
-                    <p>Across FIXORY Lab operations, the measured on-time SLA rate is 98.4%. The metric is useful because it is connected to explicit states and timestamps. Without that process context, a percentage can look precise while measuring inconsistent events.</p>
+                    <p>Connecting SLA timers directly to explicit workflow states and timestamps ensures the team sees risk early—and any turnaround metric remains grounded in consistent operational events rather than ambiguous order creation dates.</p>
                 </section>
 
                 <section>

@@ -6,6 +6,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ---
 
+## [1.0.1] - 2026-12-13
+
+### Fixed
+- Removed all unverified legacy metrics, percentages, timings, and street-level shop details from the FIXORY Lab, TUCTAC Studio, and TÂN THANH DUNG case studies and the queue-first journal essay.
+- Removed the two outdated `Note excerpt` placeholders from `pages/journal.html` so only full published essays remain.
+
+---
+
 ## [1.0.0] - 2026-12-13
 
 ### First Public Stable Release
