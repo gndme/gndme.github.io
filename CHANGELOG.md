@@ -6,6 +6,16 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ---
 
+## [1.0.0] - 2026-12-13
+
+### First Public Stable Release
+- Redesigned the portfolio to a calm, monochrome **Minimalist Engineer Index** (`#0A0A0A`, `820px` focused column, `Inter` + `JetBrains Mono`) and unified all hub, brand, and journal pages.
+- Added `/404.html`, `/llms.txt`, and a branded `1200×630` Open Graph preview image (`assets/images/og-gndme.png`) across all pages.
+- Published verified, privacy-sanitized 2026 profiles for **FIXORY Lab**, **TUCTAC Studio**, **Arsvix Robotics (`RPS-01`)**, and **VEXA**, alongside **TÂN THANH DUNG** and **TT25 Investment Consulting** case studies.
+- Removed the internal `design-system.html` page to keep the public site strictly focused on production work.
+
+---
+
 ## [0.7.0] - 2026-12-10
 
 ### Added

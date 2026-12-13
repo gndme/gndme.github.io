@@ -2,9 +2,6 @@
 layout: null
 permalink: "/journal.html"
 section: "journal"
-cursor_label: "JOURNAL"
-status_label: "SYS.LOG // JOURNAL FEED"
-status_value: "PUBLISHED"
 ---
 
 <!DOCTYPE html>
@@ -62,96 +59,52 @@ status_value: "PUBLISHED"
 <body>
     {% include site-shell-start.html %}
 
-<!-- Hero -->
-            <section style="padding-top: var(--space-96); padding-bottom: var(--space-48);">
-                <div style="font-size: 0.75rem; color: var(--accent-lime); letter-spacing: 2px; margin-bottom: var(--space-16); text-transform: uppercase;">
-                    // BUILDER NOTES & SYSTEM THOUGHTS
+            <section class="intro-block">
+                <h1 class="intro-name">Journal</h1>
+                <p class="intro-role">Builder notes on state machines, operational software, and manufacturing</p>
+                <div class="journal-filters" role="group" aria-label="Filter journal entries" style="margin-top: 24px; margin-bottom: 0;">
+                    <button class="journal-filter is-active" type="button" data-filter="all" aria-pressed="true">#all (04)</button>
+                    <button class="journal-filter" type="button" data-filter="workflow" aria-pressed="false">#workflow</button>
+                    <button class="journal-filter" type="button" data-filter="vision" aria-pressed="false">#vision</button>
+                    <button class="journal-filter" type="button" data-filter="fixory" aria-pressed="false">#fixory</button>
+                    <button class="journal-filter" type="button" data-filter="manufacturing" aria-pressed="false">#manufacturing</button>
                 </div>
-                <h1 class="hero-title-massive">
-                    BUILDER<br>
-                    <span style="color: var(--accent-lime);">JOURNAL</span>
-                </h1>
-                <p class="hero-subtitle-massive" style="margin-top: var(--space-24);">
-                    Real-world notes on Business OS architecture, workflow engineering, computer vision, and manufacturing telemetry.
-                </p>
             </section>
 
-            <!-- Tag Filter Bar -->
-            <div class="journal-filters" role="group" aria-label="Filter journal entries">
-                <button class="journal-filter is-active" type="button" data-filter="all" aria-pressed="true">#ALL (04)</button>
-                <button class="journal-filter" type="button" data-filter="workflow" aria-pressed="false">#workflow</button>
-                <button class="journal-filter" type="button" data-filter="ai" aria-pressed="false">#ai</button>
-                <button class="journal-filter" type="button" data-filter="fixory" aria-pressed="false">#fixory</button>
-                <button class="journal-filter" type="button" data-filter="manufacturing" aria-pressed="false">#manufacturing</button>
-            </div>
+            <section class="index-section">
+                <div class="index-list">
+                    <a class="index-row journal-entry" href="journal/queue-first-repair-architecture/" data-tags="workflow fixory">
+                        <span class="index-row-main">
+                            <span class="index-row-title">Why Queue-First Architecture Matters in Hardware Repair</span>
+                            <span class="index-row-desc">Replacing passive CRUD tickets with deterministic queues and stage-level SLA timers in FIXORY Lab.</span>
+                        </span>
+                        <span class="index-row-meta">2026-07-28</span>
+                    </a>
 
-            <!-- Journal Entries List -->
-            <section style="display: flex; flex-direction: column; gap: var(--space-32); margin-bottom: var(--space-96);">
-                
-                <!-- Entry 1 -->
-                <article style="background: var(--surface-100); padding: var(--space-32); border-radius: 8px; transition: transform 0.2s;" class="live-module-card journal-entry" data-tags="workflow fixory">
-                    <div style="display: flex; justify-content: space-between; align-items: center; font-size: 0.75rem; color: var(--text-mid); margin-bottom: var(--space-12);">
-                        <span>2026-07-28 // JOURNAL #04</span>
-                        <span style="color: var(--accent-lime);">#workflow · #fixory</span>
+                    <div class="index-row journal-entry" data-tags="vision manufacturing">
+                        <div class="index-row-main">
+                            <span class="index-row-title">Edge Vision vs Cloud Latency on Factory Conveyor Lines</span>
+                            <span class="index-row-desc">Note excerpt: Why local edge pipelines target sub-5ms inspection decisions instead of depending on cloud round trips.</span>
+                        </div>
+                        <span class="index-row-meta">2026-07-20 · Excerpt</span>
                     </div>
-                    <h2 style="font-family: var(--font-heading); font-size: 1.6rem; color: var(--text-white); margin-bottom: var(--space-12);">
-                        <a class="journal-entry-title-link" href="journal/queue-first-repair-architecture/">Why Queue-First Architecture Matters in Hardware Repair</a>
-                    </h2>
-                    <p style="font-size: 0.95rem; color: var(--text-high); line-height: 1.7; margin-bottom: var(--space-20);">
-                        Traditional repair management relies on CRUD entries where orders sit passively in a database. FIXORY Lab was re-architected around a Queue-First SLA engine—forcing every incoming device through active status queues and live technician assignments.
-                    </p>
-                    <a class="journal-read-link" href="journal/queue-first-repair-architecture/">READ NOTE →</a>
-                </article>
 
-                <!-- Entry 2 -->
-                <article style="background: var(--surface-100); padding: var(--space-32); border-radius: 8px; transition: transform 0.2s;" class="live-module-card journal-entry" data-tags="ai manufacturing">
-                    <div style="display: flex; justify-content: space-between; align-items: center; font-size: 0.75rem; color: var(--text-mid); margin-bottom: var(--space-12);">
-                        <span>2026-07-20 // JOURNAL #03</span>
-                        <span style="color: var(--accent-cyan);">#ai · #manufacturing</span>
+                    <div class="index-row journal-entry" data-tags="manufacturing case-study">
+                        <div class="index-row-main">
+                            <span class="index-row-title">Eliminating Un-Tracked Resin Scrap in Injection Molding</span>
+                            <span class="index-row-desc">Note excerpt: Digitizing raw polymer intake and masterbatch batching for TÂN THANH DUNG to surface floor waste.</span>
+                        </div>
+                        <span class="index-row-meta">2026-07-12 · Excerpt</span>
                     </div>
-                    <h2 style="font-family: var(--font-heading); font-size: 1.6rem; color: var(--text-white); margin-bottom: var(--space-12);">
-                        Edge Vision vs Cloud Latency on Factory Conveyor Lines
-                    </h2>
-                    <p style="font-size: 0.95rem; color: var(--text-high); line-height: 1.7; margin-bottom: var(--space-20);">
-                        Arsvix is exploring how YOLO and TensorRT edge pipelines can target sub-5ms inspection decisions without depending on cloud round trips.
-                    </p>
-                    <div style="font-size: 0.8rem; color: var(--accent-cyan);">
-                        NOTE EXCERPT
-                    </div>
-                </article>
 
-                <!-- Entry 3 -->
-                <article style="background: var(--surface-100); padding: var(--space-32); border-radius: 8px; transition: transform 0.2s;" class="live-module-card journal-entry" data-tags="manufacturing case-study">
-                    <div style="display: flex; justify-content: space-between; align-items: center; font-size: 0.75rem; color: var(--text-mid); margin-bottom: var(--space-12);">
-                        <span>2026-07-12 // JOURNAL #02</span>
-                        <span style="color: var(--accent-orange);">#manufacturing · #case-study</span>
-                    </div>
-                    <h2 style="font-family: var(--font-heading); font-size: 1.6rem; color: var(--text-white); margin-bottom: var(--space-12);">
-                        Eliminating Un-Tracked Resin Scrap in Injection Molding
-                    </h2>
-                    <p style="font-size: 0.95rem; color: var(--text-high); line-height: 1.7; margin-bottom: var(--space-20);">
-                        A design note on digitizing raw polymer intake and masterbatch ratio batching for TÂN THANH DUNG to make material variance visible and reduce untracked floor waste.
-                    </p>
-                    <div style="font-size: 0.8rem; color: var(--accent-orange);">
-                        NOTE EXCERPT
-                    </div>
-                </article>
-
-                <!-- Entry 4 -->
-                <article style="background: var(--surface-100); padding: var(--space-32); border-radius: 8px; transition: transform 0.2s;" class="live-module-card journal-entry" data-tags="workflow philosophy">
-                    <div style="display: flex; justify-content: space-between; align-items: center; font-size: 0.75rem; color: var(--text-mid); margin-bottom: var(--space-12);">
-                        <span>2026-07-01 // JOURNAL #01</span>
-                        <span style="color: var(--text-white);">#workflow · #philosophy</span>
-                    </div>
-                    <h2 style="font-family: var(--font-heading); font-size: 1.6rem; color: var(--text-white); margin-bottom: var(--space-12);">
-                        <a class="journal-entry-title-link" href="journal/workflow-before-crud/">Workflow Before CRUD: The Core Design Principle</a>
-                    </h2>
-                    <p style="font-size: 0.95rem; color: var(--text-high); line-height: 1.7; margin-bottom: var(--space-20);">
-                        Why building enterprise software should start with operational state machines rather than database tables. The foundational philosophy behind all Business OS modules at gndme.
-                    </p>
-                    <a class="journal-read-link" href="journal/workflow-before-crud/">READ NOTE →</a>
-                </article>
-
+                    <a class="index-row journal-entry" href="journal/workflow-before-crud/" data-tags="workflow philosophy">
+                        <span class="index-row-main">
+                            <span class="index-row-title">Workflow Before CRUD: The Core Design Principle</span>
+                            <span class="index-row-desc">Why operational software should start with explicit state machines rather than database tables.</span>
+                        </span>
+                        <span class="index-row-meta">2026-07-01</span>
+                    </a>
+                </div>
             </section>
 
     {% include site-shell-end.html %}

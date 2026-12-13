@@ -39,5 +39,4 @@
 
 ## Optional
 
-- [Design System & UI/UX QA Hub](https://gndme.github.io/design-system.html): Internal design tokens, typography scale, and UI QA reference.
 - [XML Sitemap](https://gndme.github.io/sitemap.xml): Canonical URL index for search engines.

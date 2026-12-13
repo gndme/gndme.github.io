@@ -6,7 +6,7 @@ Public systems architecture portfolio of **Lợi Mai Công Trung (gndme)**.
 
 ## Scope
 
-The portfolio documents workflow-first operating systems and technical decisions across repair, niche commerce, manufacturing, and legal-service operations. It also connects the gndme identity with FIXORY Lab, TUCTAC Studio, Arsvix, TÂN THANH DUNG, and TT25 Investment Consulting.
+The portfolio documents workflow-first operating systems and technical decisions across repair, niche commerce, robotics, smart glazing, manufacturing, and legal-service operations. It connects the gndme identity (`Lợi Mai Công Trung`) with FIXORY Lab, TUCTAC Studio, Arsvix Robotics (`RPS-01`), VEXA, TÂN THANH DUNG, and TT25 Investment Consulting.
 
 ## Repository model
 

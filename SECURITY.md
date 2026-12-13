@@ -2,7 +2,7 @@
 
 ## Supported Versions
 
-Security updates are provided for the latest public release (`v0.7.0`).
+Security updates are provided for the latest public release (`v1.0.0`).
 
 ---
 
