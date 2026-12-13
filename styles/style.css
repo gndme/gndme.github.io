@@ -2375,6 +2375,50 @@ button:focus-visible {
     border-color: #FFFFFF;
 }
 
+/* --------------------------------------------------------
+   ABOUT: COMPACT 3-COLUMN CORE STACK
+   -------------------------------------------------------- */
+.about-stack-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.about-stack-col {
+    background: var(--surface-100);
+    border: 1px solid var(--border-subtle);
+    border-radius: 10px;
+    padding: 18px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.about-stack-title {
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--text-mid);
+}
+
+.about-stack-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.about-stack-chip {
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    color: var(--text-100);
+    background: var(--surface-200);
+    border: 1px solid var(--border-subtle);
+    border-radius: 6px;
+    padding: 4px 10px;
+}
+
 /* Responsive */
 @media (max-width: 900px) {
     .header-status-pill {
@@ -2492,6 +2536,9 @@ button:focus-visible {
     }
     .studio-brands-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .about-stack-grid {
+        grid-template-columns: 1fr;
     }
     .proof-strip {
         grid-template-columns: repeat(2, minmax(0, 1fr));
