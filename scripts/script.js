@@ -1,9 +1,10 @@
 /**
  * GNDME Application Orchestrator
- * High-performance standalone script for interactive cursor, navigation & micro-animations.
+ * Standalone script for minimalist pointer cursor, sticky glass header,
+ * mobile navigation toggle, and journal topic filtering.
  */
 document.addEventListener('DOMContentLoaded', function() {
-    // 1. Custom Cursor & Hover States
+    // 1. Minimalist Custom Cursor (Fine-Pointer Devices Only)
     const cursor = document.getElementById('cursor');
     const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
     if (cursor && finePointer) {
@@ -19,7 +20,7 @@ document.addEventListener('DOMContentLoaded', function() {
         let hasMoved = false;
 
         function renderCursor() {
-            const easing = reducedMotion ? 1 : 0.24;
+            const easing = reducedMotion ? 1 : 0.28;
             currentX += (targetX - currentX) * easing;
             currentY += (targetY - currentY) * easing;
             cursor.style.transform = 'translate3d(' + currentX + 'px, ' + currentY + 'px, 0) translate(-50%, -50%)';
@@ -68,29 +69,45 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     }
 
-    // 2. Active Page Highlighting
-    const currentPath = window.location.pathname.split('/').pop() || 'index.html';
-    const navLinks = document.querySelectorAll('.nav-link');
-    navLinks.forEach(function(link) {
-        const href = link.getAttribute('href');
-        if (href && (href === currentPath || (currentPath === '' && href === 'index.html'))) {
-            link.classList.add('active');
+    // 2. Mobile Navigation Toggle
+    const navToggle = document.querySelector('.nav-toggle');
+    const primaryNav = document.querySelector('.primary-nav');
+    if (navToggle && primaryNav) {
+        function closeNav() {
+            primaryNav.classList.remove('is-open');
+            navToggle.setAttribute('aria-expanded', 'false');
+            navToggle.textContent = 'Menu';
         }
-    });
 
-    // 3. Status Bar Scroll Border Transition
-    const sysStatus = document.querySelector('.sys-status');
-    if (sysStatus) {
-        window.addEventListener('scroll', function() {
-            if (window.scrollY > 100) {
-                sysStatus.style.borderColor = 'var(--border-active)';
-            } else {
-                sysStatus.style.borderColor = 'var(--border-subtle)';
+        navToggle.addEventListener('click', function() {
+            const isOpen = primaryNav.classList.toggle('is-open');
+            navToggle.setAttribute('aria-expanded', String(isOpen));
+            navToggle.textContent = isOpen ? 'Close' : 'Menu';
+        });
+
+        primaryNav.querySelectorAll('.nav-link').forEach(function(link) {
+            link.addEventListener('click', closeNav);
+        });
+
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape' && primaryNav.classList.contains('is-open')) {
+                closeNav();
+                navToggle.focus();
             }
         });
     }
 
-    // 4. Journal topic filtering
+    // 3. Sticky Header Scroll State
+    const siteHeader = document.querySelector('.site-header');
+    if (siteHeader) {
+        function syncHeaderScroll() {
+            siteHeader.classList.toggle('is-scrolled', window.scrollY > 24);
+        }
+        syncHeaderScroll();
+        window.addEventListener('scroll', syncHeaderScroll, { passive: true });
+    }
+
+    // 4. Journal Topic Filtering
     const journalFilters = document.querySelectorAll('.journal-filter');
     const journalEntries = document.querySelectorAll('.journal-entry');
     journalFilters.forEach(function(filterButton) {
