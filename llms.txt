@@ -1,6 +1,6 @@
 # gndme — Lợi Mai Công Trung
 
-> Lợi Mai Công Trung, known online as **gndme** (`TrungLMC`), is a Vietnamese independent systems architect, brand founder, and Computer Science alumnus of the University of Information Technology - VNUHCM (UIT) based in Ho Chi Minh City. He operates revenue-generating brands (`FIXORY Lab`, `TUCTAC Studio`), builds product/brand ventures (`Arsvix Robotics RPS-01`, `VEXA`), and architects client production operating systems (`TÂN THANH DUNG`, `TT25 Investment Consulting`).
+> Lợi Mai Công Trung, known online as **gndme** (`TrungLMC`), is a Vietnamese independent systems architect and brand founder with a Computer Science background at the University of Information Technology - VNUHCM (UIT), based in Ho Chi Minh City. He operates revenue-generating brands (`FIXORY Lab`, `TUCTAC Studio`), builds product/brand ventures (`Arsvix Robotics RPS-01`, `VEXA`), and architects client production operating systems (`TÂN THANH DUNG`, `TT25 Investment Consulting`).
 
 ## Identity & Profile
 
@@ -12,17 +12,17 @@
 
 - [Brands Hub](https://gndme.github.io/brands.html): Index of brands operated and built by gndme.
 - [FIXORY Lab](https://gndme.github.io/brands/fixory-lab/): Self-funded gaming hardware repair & 3D-resin custom studio operating across 2 HCMC labs (`fixorylab.vn`), running on an in-house Repair OS with automated build-time logic checks, browser gear diagnostics, and public tracking.
-- [TUCTAC Studio](https://gndme.github.io/brands/tuctac-studio/): Self-funded D2C 1/12 collectible figure & wired soft-goods studio operating since 2022 (`tuctac.net`), running on a multi-currency Commerce OS (VND/USD) with pre-deploy schema validation and Kubelka-Munk color-mixing tools.
+- [TUCTAC Studio](https://gndme.github.io/brands/tuctac-studio/): Self-funded D2C 1/12 collectible figure & wired soft-goods studio operating since 2020 (`tuctac.net`), running on a multi-currency Commerce OS (VND/USD) with pre-deploy schema validation and Kubelka-Munk color-mixing tools.
 - [Arsvix Robotics (RPS-01)](https://gndme.github.io/brands/arsvix/): Modular 6-DOF desktop robotic arm R&D (`github.com/gndme/RPS-01`), pre-prototype simulation and CAD verified (Three.js/SciPy FK/IK, OpenCV homography, scripted CAD tooling).
 - [VEXA](https://gndme.github.io/brands/vexa/): Smart glazing & PDLC electric film brand using Korean smart-film technology, currently pre-launch with a bilingual VI/EN web platform, interactive optical estimator, and unified internal quoting CRM built by gndme.
 
 ## Enterprise Case Studies
 
 - [Case Studies Hub](https://gndme.github.io/case-studies.html): Production operating system case studies across four operational domains.
-- [FIXORY Lab Case Study](https://gndme.github.io/case-studies/fixory-lab/): Queue-first Repair OS across 2 labs, 12 technical states, browser diagnostics, and public tracking.
-- [TUCTAC Studio Case Study](https://gndme.github.io/case-studies/tuctac-studio/): Collector storefront and Studio OS for scarce-drop reservations and fulfillment.
-- [TÂN THANH DUNG Case Study](https://gndme.github.io/case-studies/tan-thanh-dung/): Connected corporate website and PlasticApp Manufacturing OS across 2 warehouses and 10 injection-molding machines.
-- [TT25 Investment Consulting Case Study](https://gndme.github.io/case-studies/tt25/): 12-module Immigration & Investment Service OS with SLA Command Center and 5-stage case workflow.
+- [FIXORY Lab Case Study](https://gndme.github.io/case-studies/fixory-lab/): Queue-first Repair OS across 2 HCMC labs, 24 backend modules, 21 build-time invariants, browser gear diagnostics, and public tracking.
+- [TUCTAC Studio Case Study](https://gndme.github.io/case-studies/tuctac-studio/): Multi-currency D2C storefront and Studio OS (VND/USD) with OrderFSM, 15-minute checkout holds, and 4-gate deploy validation.
+- [TÂN THANH DUNG Case Study](https://gndme.github.io/case-studies/tan-thanh-dung/): Connected corporate website and PlasticApp Manufacturing OS linking B2B orders, warehouse inventory, and production scheduling.
+- [TT25 Investment Consulting Case Study](https://gndme.github.io/case-studies/tt25/): Legal & Immigration Service OS with SLA queues, document checklists, and role-based case workflows.
 
 ## Engineering Journal
 

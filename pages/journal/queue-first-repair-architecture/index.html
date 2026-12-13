@@ -14,7 +14,7 @@ main_class: "journal-article"
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Queue-First Architecture for Hardware Repair | gndme</title>
-    <meta name="description" content="How gndme designed FIXORY Lab around active work queues, explicit ownership, SLA risk, diagnostics, and a 12-state repair workflow.">
+    <meta name="description" content="How gndme designed FIXORY Lab around active work queues, explicit ownership, SLA risk, diagnostics, and a controlled repair workflow.">
     <meta name="robots" content="index,follow,max-image-preview:large">
     <link rel="canonical" href="https://gndme.github.io/journal/queue-first-repair-architecture/">
     <meta property="og:title" content="Why Queue-First Architecture Matters in Hardware Repair">
@@ -44,10 +44,10 @@ main_class: "journal-article"
           "headline": "Why Queue-First Architecture Matters in Hardware Repair",
           "url": "https://gndme.github.io/journal/queue-first-repair-architecture/",
           "mainEntityOfPage": "https://gndme.github.io/journal/queue-first-repair-architecture/",
-          "description": "How FIXORY Lab uses active work queues, explicit ownership, SLA risk, diagnostics, and a 12-state repair workflow.",
+          "description": "How FIXORY Lab uses active work queues, explicit ownership, SLA risk, diagnostics, and a controlled repair workflow.",
           "image": "https://gndme.github.io/assets/images/case-studies/fixory-lab/operations-overview.webp",
-          "datePublished": "2026-07-28",
-          "dateModified": "2026-09-08",
+          "datePublished": "2026",
+          "dateModified": "2026",
           "articleSection": "Repair Operating Systems",
           "keywords": ["queue-first architecture", "repair management", "FIXORY Lab", "SLA", "workflow engineering"],
           "author": { "@id": "https://gndme.github.io/#person" },
@@ -91,13 +91,12 @@ main_class: "journal-article"
             </nav>
 
             <header class="journal-article-header">
-                <div class="case-eyebrow">// WORKFLOW · FIXORY LAB · JOURNAL #04</div>
+                <div class="case-eyebrow">// WORKFLOW · FIXORY LAB</div>
                 <h1>WHY QUEUE-FIRST ARCHITECTURE MATTERS IN HARDWARE REPAIR.</h1>
                 <p class="journal-article-dek">A repair order should never disappear into a database. It should remain visible as owned work—with a next action, a clock, and proof of completion.</p>
                 <div class="journal-meta">
                     <span>By <strong>Lợi Mai Công Trung (gndme)</strong></span>
-                    <span>Published <time datetime="2026-07-28">July 28, 2026</time></span>
-                    <span>Updated <time datetime="2026-09-08">September 8, 2026</time></span>
+                    <span>Published <time datetime="2026">2026</time></span>
                     <span>9 min read</span>
                 </div>
             </header>
@@ -135,8 +134,8 @@ main_class: "journal-article"
                 </section>
 
                 <section>
-                    <h2>TWELVE STATES CREATE A SHARED LANGUAGE.</h2>
-                    <p>FIXORY Lab uses a controlled 12-state technical workflow. The value is not the number itself. The value is that front desk staff, technicians, quality control, and customers interpret progress through the same canonical model.</p>
+                    <h2>EXPLICIT STATES CREATE A SHARED LANGUAGE.</h2>
+                    <p>FIXORY Lab uses a controlled state-machine workflow. The value is not a particular state count—it is that front desk staff, technicians, quality control, and customers interpret progress through the same canonical model.</p>
                     <p>Each state represents a meaningful operational condition, not a decorative label. Transitions can require an assigned technician, customer approval, parts allocation, a diagnostic result, a completed checklist, or a quality-control measurement. Exception paths make waiting visible rather than allowing a stalled device to look like active work.</p>
                     <p>The public tracking experience can then translate internal technical states into language customers understand. Internal detail stays protected, while progress remains transparent. One state machine supports both audiences without exposing customer data or financial information.</p>
                 </section>
