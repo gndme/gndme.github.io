@@ -2578,6 +2578,65 @@ button:focus-visible {
     text-decoration: underline;
 }
 
+.journal-body pre {
+    background: #1C1B19;
+    color: #F5F3EE;
+    border-radius: 10px;
+    padding: 18px 20px;
+    overflow-x: auto;
+    margin: 20px 0 24px;
+    font-family: var(--font-mono);
+    font-size: 0.82rem;
+    line-height: 1.65;
+    border: 1px solid var(--border-subtle);
+}
+
+.journal-body pre code {
+    background: transparent;
+    color: inherit;
+    padding: 0;
+    border: none;
+    font-size: inherit;
+}
+
+.journal-body :not(pre) > code {
+    font-family: var(--font-mono);
+    font-size: 0.84em;
+    background: var(--surface-200);
+    color: var(--text-100);
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+.journal-faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 16px;
+}
+
+.journal-faq-item {
+    background: var(--surface-100);
+    border: 1px solid var(--border-subtle);
+    border-radius: 10px;
+    padding: 18px 20px;
+}
+
+.journal-faq-q {
+    font-family: var(--font-heading);
+    font-size: 0.98rem;
+    font-weight: 600;
+    color: var(--text-100);
+    margin-bottom: 6px;
+}
+
+.journal-faq-a {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: var(--text-high);
+    margin: 0;
+}
+
 /* Responsive */
 @media (max-width: 900px) {
     .header-status-pill {

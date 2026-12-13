@@ -27,6 +27,7 @@
 ## Engineering Journal
 
 - [Builder Journal](https://gndme.github.io/journal.html): Notes on Business OS architecture, commerce state machines, robotics validation, and hardware repair.
+- [Web Push (VAPID) & iOS PWA App Badge with FastAPI (No Firebase)](https://gndme.github.io/journal/web-push-vapid-ios-pwa-fastapi/): Production guide for pywebpush VAPID notifications, 410 Gone cleanup, and iOS 16.4+ PWA app badges.
 - [OrderFSM & Pre-Deploy Schema Gates in Multi-Currency D2C](https://gndme.github.io/journal/orderfsm-and-schema-gates/): Centralized order state machines, 15-minute checkout holds, and live PostgreSQL schema checks at TUCTAC Studio.
 - [Separating Simulation, CAD, and Physical Validation in Desktop Robotics](https://gndme.github.io/journal/separating-sim-cad-physical-validation/): Isolating Three.js/SciPy kinematics, OpenCV calibration, and SOLIDWORKS CAD checks from benchtop validation in Arsvix RPS-01.
 - [Why Queue-First Architecture Matters in Hardware Repair](https://gndme.github.io/journal/queue-first-repair-architecture/): Replacing passive CRUD tickets with deterministic queues and SLA timers in FIXORY Lab.
