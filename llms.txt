@@ -1,0 +1,42 @@
+# gndme — Lợi Mai Công Trung
+
+> Lợi Mai Công Trung, known online as **gndme** (`TrungLMC`), is a Vietnamese independent systems architect, brand founder, and Computer Science alumnus of the University of Information Technology - VNUHCM (UIT). He builds workflow-first Business Operating Systems for hardware repair, niche commerce, manufacturing, and legal-service operations.
+
+## Identity & Profile
+
+- [Portfolio Home](https://gndme.github.io/): Overview of Business Operating Systems, founded brands, and enterprise case studies by Lợi Mai Công Trung (gndme).
+- [About Lợi Mai Công Trung (gndme)](https://gndme.github.io/about.html): Personal identity bridge, UIT background, engineering stack, and direct contact.
+- [GitHub Profile](https://github.com/gndme): Public code repositories and open engineering work for `@gndme`.
+
+## Brands Founded
+
+- [Brands Hub](https://gndme.github.io/brands.html): Index of technology brands founded and engineered by gndme.
+- [FIXORY Lab](https://gndme.github.io/brands/fixory-lab/): Repair & custom gaming hardware studio operating on a queue-first Repair Operating System.
+- [TUCTAC Studio](https://gndme.github.io/brands/tuctac-studio/): Niche commerce studio for 3D collectible figure drops, pre-orders, and multi-channel fulfillment.
+- [Arsvix](https://gndme.github.io/brands/arsvix/): Industrial computer vision venture building real-time conveyor inspection, defect ejection, and PLC telemetry.
+
+## Enterprise Case Studies
+
+- [Case Studies Hub](https://gndme.github.io/case-studies.html): Production operating system case studies across four operational domains.
+- [FIXORY Lab Case Study](https://gndme.github.io/case-studies/fixory-lab/): 9-module queue-first Repair OS across 2 labs and 12 technical states.
+- [TUCTAC Studio Case Study](https://gndme.github.io/case-studies/tuctac-studio/): Collector storefront and Studio OS for scarce-drop reservations and fulfillment.
+- [TÂN THANH DUNG Case Study](https://gndme.github.io/case-studies/tan-thanh-dung/): Connected public website and PlasticApp Manufacturing OS across 2 warehouses and 10 injection-molding machines.
+- [TT25 Investment Consulting Case Study](https://gndme.github.io/case-studies/tt25/): 12-module Immigration & Investment Service OS with SLA Command Center and 5-stage case workflow.
+
+## Engineering Journal
+
+- [Builder Journal](https://gndme.github.io/journal.html): Notes on Business OS architecture, workflow engineering, AI integration, and manufacturing telemetry.
+- [Why Queue-First Architecture Matters in Hardware Repair](https://gndme.github.io/journal/queue-first-repair-architecture/): Replacing passive CRUD tickets with deterministic queues and SLA timers in FIXORY Lab.
+- [Workflow Before CRUD: The Core Design Principle](https://gndme.github.io/journal/workflow-before-crud/): Modeling operational state machines and transitions before database tables.
+
+## Live Production Domains
+
+- [fixorylab.vn](https://fixorylab.vn): Live production platform for FIXORY Lab.
+- [tuctac.net](https://tuctac.net): Live production storefront for TUCTAC Studio.
+- [tanthanhdung.vn](https://tanthanhdung.vn): Live corporate digital ecosystem for TÂN THANH DUNG.
+- [tt25.vn](https://tt25.vn): Live digital platform for TT25 Investment Consulting.
+
+## Optional
+
+- [Design System & UI/UX QA Hub](https://gndme.github.io/design-system.html): Internal design tokens, typography scale, and UI QA reference.
+- [XML Sitemap](https://gndme.github.io/sitemap.xml): Canonical URL index for search engines.
