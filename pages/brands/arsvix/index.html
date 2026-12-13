@@ -10,11 +10,11 @@ section: "brands"
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Arsvix Robotics (RPS-01) // Modular 6-DOF Arm &amp; Vision R&amp;D | gndme</title>
-    <meta name="description" content="RPS-01 (Arsvix Robotics) is an open R&D project building a modular 6-DOF desktop robotic arm with J6 quick-change tooling, Eye-to-Hand OpenCV calibration, and Three.js FK/IK simulation.">
+    <meta name="description" content="RPS-01 (Arsvix Robotics) is an R&D project building a modular 6-DOF desktop robotic arm with quick-change tooling, camera-to-robot OpenCV calibration, and 3D FK/IK simulation.">
     <meta name="robots" content="index,follow,max-image-preview:large">
     <link rel="canonical" href="https://gndme.github.io/brands/arsvix/">
     <meta property="og:title" content="Arsvix Robotics (RPS-01) — Modular 6-DOF Arm &amp; Vision R&amp;D">
-    <meta property="og:description" content="Pre-prototype desktop 6-DOF robotic arm with J6 quick-change tooling, Three.js FK/IK simulation, SOLIDWORKS CAD verification, and Eye-to-Hand OpenCV vision.">
+    <meta property="og:description" content="Pre-prototype desktop 6-DOF robotic arm with quick-change tooling, Three.js FK/IK simulation, CAD verification, and camera-to-robot OpenCV vision.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://gndme.github.io/brands/arsvix/">
     <meta property="og:site_name" content="gndme">
@@ -24,7 +24,7 @@ section: "brands"
     <meta property="og:image:alt" content="gndme — Lợi Mai Công Trung | Business Operating Systems & Brand Engineering">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Arsvix Robotics (RPS-01) — Modular 6-DOF Arm &amp; Vision R&amp;D">
-    <meta name="twitter:description" content="Pre-prototype desktop 6-DOF robotic arm with J6 quick-change tooling, Three.js FK/IK simulation, and Eye-to-Hand OpenCV vision.">
+    <meta name="twitter:description" content="Pre-prototype desktop 6-DOF robotic arm with quick-change tooling, Three.js FK/IK simulation, and OpenCV vision.">
     <meta name="twitter:image" content="https://gndme.github.io/assets/images/og-gndme.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -48,7 +48,7 @@ section: "brands"
           "name": "RPS-01 (Arsvix Robotics)",
           "codeRepository": "https://github.com/gndme/RPS-01",
           "url": "https://gndme.github.io/brands/arsvix/",
-          "description": "Pre-prototype modular 6-DOF desktop robotic arm with J6 quick-change flange, Eye-to-Hand OpenCV ArUco homography, and Three.js/SciPy FK/IK simulation.",
+          "description": "Pre-prototype modular 6-DOF desktop robotic arm with quick-change flange, camera-to-robot OpenCV ArUco homography, and Three.js/SciPy FK/IK simulation.",
           "programmingLanguage": ["Python", "JavaScript"],
           "author": { "@id": "https://gndme.github.io/#person" }
         },
@@ -83,88 +83,81 @@ section: "brands"
 
             <section class="intro-block" style="padding-top: 24px;">
                 <h1 class="intro-name">Arsvix Robotics (RPS-01)</h1>
-                <p class="intro-role">Modular 6-DOF Desktop Arm &amp; Eye-to-Hand Vision · Pre-Prototype (V0 Sim &amp; CAD Verified)</p>
+                <p class="intro-role">Modular 6-DOF Desktop Arm &amp; Computer Vision · Pre-Prototype (Simulation &amp; CAD Verified)</p>
                 <p class="intro-bio">
-                    RPS-01 is an R&amp;D project building an accessible 6-DOF desktop robotic arm with a standardized J6 quick-change flange for interchangeable end-effectors—grippers, sorting paddles, calibration probes, and small-part surface finishing tools (keycaps, mouse shells, 75% keyboards).
+                    RPS-01 is an R&amp;D project building an accessible 6-DOF desktop robotic arm with a standardized quick-change wrist flange for interchangeable end-effectors—grippers, sorting paddles, calibration probes, and small-part surface finishing tools.
                 </p>
                 <p class="intro-bio">
-                    Source repository: <a class="entity-link" href="https://github.com/gndme/RPS-01" target="_blank" rel="noopener noreferrer">github.com/gndme/RPS-01 ↗</a> (predecessor project separated into <code>gndme/SmartPack-Denester</code>).
+                    Public repository: <a class="entity-link" href="https://github.com/gndme/RPS-01" target="_blank" rel="noopener noreferrer">github.com/gndme/RPS-01 ↗</a>.
                 </p>
 
                 <div class="case-facts" style="margin-top: 32px;">
                     <div>
                         <span class="case-facts-label">Stage</span>
-                        <strong>Pre-Prototype (V0)</strong>
+                        <strong>Pre-Prototype</strong>
                     </div>
                     <div>
                         <span class="case-facts-label">Verification</span>
                         <strong>Sim &amp; CAD Verified</strong>
                     </div>
                     <div>
-                        <span class="case-facts-label">Safety Gate G6</span>
-                        <strong>BLOCKED (Chemical)</strong>
+                        <span class="case-facts-label">Physical Build</span>
+                        <strong>In Progress</strong>
                     </div>
                     <div>
                         <span class="case-facts-label">Stack</span>
-                        <strong>Python · OpenCV · SOLIDWORKS</strong>
+                        <strong>Python · OpenCV · CAD</strong>
                     </div>
                 </div>
             </section>
 
             <section class="index-section">
                 <div class="index-heading">
-                    <h2>Verified in Codebase (Software / Sim / CAD)</h2>
+                    <h2>Verified Software, Simulation &amp; CAD</h2>
                 </div>
                 <div class="index-list">
                     <div class="index-row">
                         <div class="index-row-main">
-                            <span class="index-row-title">V0 6-DOF Kinematics &amp; Three.js Simulator</span>
-                            <span class="index-row-desc">Browser 3D simulator (<code>sim_6dof_web.html</code>) with J6 flange, 2-finger gripper, virtual conveyor, FK controls, and Python/SciPy 6×6 Damped Least Squares IK solver passing 6/6 FK→IK→FK convergence tests.</span>
+                            <span class="index-row-title">6-DOF Kinematics &amp; 3D Web Simulator</span>
+                            <span class="index-row-desc">Browser 3D simulator built with Three.js featuring a virtual conveyor, wrist tooling, FK joint controls, and a Python/SciPy 6×6 Damped Least Squares IK solver passing 6/6 convergence checks.</span>
                         </div>
                         <span class="index-row-meta">Code verified</span>
                     </div>
                     <div class="index-row">
                         <div class="index-row-main">
-                            <span class="index-row-title">Eye-to-Hand Vision V1</span>
-                            <span class="index-row-desc">Planar calibration via 4 ArUco markers (<code>DICT_4X4_50</code>) and <code>cv2.findHomography</code> (2D pixel → robot X, Y, Z mm) with a pluggable <code>ObjectDetector</code> interface (HSV test detector ready for YOLO).</span>
+                            <span class="index-row-title">Camera-to-Robot Vision Calibration</span>
+                            <span class="index-row-desc">Planar calibration using ArUco fiducial markers and OpenCV homography to map 2D image coordinates to physical robot coordinates (mm), behind a swappable object detector interface.</span>
                         </div>
                         <span class="index-row-meta">Code verified</span>
                     </div>
                     <div class="index-row">
                         <div class="index-row-main">
-                            <span class="index-row-title">SOLIDWORKS 2025 COM Automation &amp; J6 Flange</span>
-                            <span class="index-row-desc"><code>build_j6_flange.py</code> + independent <code>verify_j6_flange.py</code> confirming 0 rebuild errors, 1 solid body per part, and 0 CAD collisions for the J6 quick-change flange and calibration probe.</span>
+                            <span class="index-row-title">Scripted CAD Tooling &amp; Collision Checks</span>
+                            <span class="index-row-desc">Programmatic SOLIDWORKS CAD generation and automated verification for the quick-change wrist flange and calibration probe, confirming zero rebuild errors and zero geometric collisions.</span>
                         </div>
                         <span class="index-row-meta">CAD verified</span>
                     </div>
-                    <div class="index-row">
-                        <div class="index-row-main">
-                            <span class="index-row-title">V1 Manufacturing Plan &amp; Dual-Axis Governance</span>
-                            <span class="index-row-desc">Bambu Lab A1 Mini PETG print guide for 36 frame parts, batch BOM, clean-room IP isolation (PAROL6 V1 testbed separated from V2 proprietary arm), and SOT validator (Gates G0–G8 × Modules M01–M06).</span>
-                        </div>
-                        <span class="index-row-meta">SOT verified</span>
-                    </div>
                 </div>
             </section>
 
             <section class="index-section">
                 <div class="index-heading">
-                    <h2>Not Yet Physically Built (Strict Separation)</h2>
+                    <h2>Upcoming Physical Milestones</h2>
                 </div>
                 <div class="index-list">
                     <div class="index-row">
                         <div class="index-row-main">
-                            <span class="index-row-title">Physical 6-DOF Arm &amp; Electronics</span>
-                            <span class="index-row-desc">36 PETG parts, NEMA 17 + planetary gearboxes, TMC5160 drivers, and real-time firmware are queued for V1 dry-run assembly; no physical repeatability or load test yet.</span>
+                            <span class="index-row-title">3D-Printed Frame &amp; Dry-Run Assembly</span>
+                            <span class="index-row-desc">Tolerance test prints, actuator/driver assembly, and dry-run repeatability checks on the bench before live tooling integration.</span>
                         </div>
-                        <span class="index-row-meta">Next milestone</span>
+                        <span class="index-row-meta">Next</span>
                     </div>
                     <div class="index-row">
                         <div class="index-row-main">
-                            <span class="index-row-title">Paint Booth &amp; Solvent Spraying (Gate G6)</span>
-                            <span class="index-row-desc">Exhaust, enclosure, and chemical safety remain strictly <code>BLOCKED</code> until dry-run mechanics and physical Eye-to-Hand calibration accuracy are validated first.</span>
+                            <span class="index-row-title">Physical Vision Calibration &amp; Safety Validation</span>
+                            <span class="index-row-desc">Measuring real camera-to-probe positioning error on the bench; enclosure and exhaust safety validation remains gated prior to any surface-finishing tests.</span>
                         </div>
-                        <span class="index-row-meta">Blocked</span>
+                        <span class="index-row-meta">Gated</span>
                     </div>
                 </div>
             </section>

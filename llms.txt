@@ -11,22 +11,22 @@
 ## Brands & Ventures
 
 - [Brands Hub](https://gndme.github.io/brands.html): Index of brands operated and built by gndme.
-- [FIXORY Lab](https://gndme.github.io/brands/fixory-lab/): Self-funded gaming hardware repair & 3D-resin scroll-wheel studio operating across 2 HCMC labs (`fixorylab.vn`, Repair OS V2: 24 backend modules, 21 build-time invariants, WebHID gear tools, 250 SSG pages, 657 logged orders).
-- [TUCTAC Studio](https://gndme.github.io/brands/tuctac-studio/): Self-funded D2C 1/12 collectible figure & wired soft-goods studio operating since 2022 (`tuctac.net`, Commerce OS v5.0: 20 FastAPI routers, 4-gate deploy pipeline across 274+ live orders, VND/USD checkout, Kubelka-Munk paint mixer).
-- [Arsvix Robotics (RPS-01)](https://gndme.github.io/brands/arsvix/): Modular 6-DOF desktop robotic arm R&D (`github.com/gndme/RPS-01`, pre-prototype V0 Three.js/SciPy FK/IK simulation & SOLIDWORKS COM CAD verified, Eye-to-Hand OpenCV calibration, Gate G6 chemical safety blocked).
-- [VEXA](https://gndme.github.io/brands/vexa/): Smart glazing & PDLC electric film brand paired with VSION (Korea) technology, currently pre-launch with bilingual VI/EN platform, interactive optical `SpecEngine`, and internal CRM built by gndme.
+- [FIXORY Lab](https://gndme.github.io/brands/fixory-lab/): Self-funded gaming hardware repair & 3D-resin custom studio operating across 2 HCMC labs (`fixorylab.vn`), running on an in-house Repair OS with automated build-time logic checks, browser gear diagnostics, and public tracking.
+- [TUCTAC Studio](https://gndme.github.io/brands/tuctac-studio/): Self-funded D2C 1/12 collectible figure & wired soft-goods studio operating since 2022 (`tuctac.net`), running on a multi-currency Commerce OS (VND/USD) with pre-deploy schema validation and Kubelka-Munk color-mixing tools.
+- [Arsvix Robotics (RPS-01)](https://gndme.github.io/brands/arsvix/): Modular 6-DOF desktop robotic arm R&D (`github.com/gndme/RPS-01`), pre-prototype simulation and CAD verified (Three.js/SciPy FK/IK, OpenCV homography, scripted CAD tooling).
+- [VEXA](https://gndme.github.io/brands/vexa/): Smart glazing & PDLC electric film brand using Korean smart-film technology, currently pre-launch with a bilingual VI/EN web platform, interactive optical estimator, and unified internal quoting CRM built by gndme.
 
 ## Enterprise Case Studies
 
 - [Case Studies Hub](https://gndme.github.io/case-studies.html): Production operating system case studies across four operational domains.
-- [FIXORY Lab Case Study](https://gndme.github.io/case-studies/fixory-lab/): Queue-first Repair OS V2 across 2 labs, 12 technical states, WebHID diagnostics, and public tracking.
+- [FIXORY Lab Case Study](https://gndme.github.io/case-studies/fixory-lab/): Queue-first Repair OS across 2 labs, 12 technical states, browser diagnostics, and public tracking.
 - [TUCTAC Studio Case Study](https://gndme.github.io/case-studies/tuctac-studio/): Collector storefront and Studio OS for scarce-drop reservations and fulfillment.
 - [TÂN THANH DUNG Case Study](https://gndme.github.io/case-studies/tan-thanh-dung/): Connected corporate website and PlasticApp Manufacturing OS across 2 warehouses and 10 injection-molding machines.
 - [TT25 Investment Consulting Case Study](https://gndme.github.io/case-studies/tt25/): 12-module Immigration & Investment Service OS with SLA Command Center and 5-stage case workflow.
 
 ## Engineering Journal
 
-- [Builder Journal](https://gndme.github.io/journal.html): Notes on Business OS architecture, workflow engineering, AI integration, and manufacturing telemetry.
+- [Builder Journal](https://gndme.github.io/journal.html): Notes on Business OS architecture, workflow engineering, and manufacturing telemetry.
 - [Why Queue-First Architecture Matters in Hardware Repair](https://gndme.github.io/journal/queue-first-repair-architecture/): Replacing passive CRUD tickets with deterministic queues and SLA timers in FIXORY Lab.
 - [Workflow Before CRUD: The Core Design Principle](https://gndme.github.io/journal/workflow-before-crud/): Modeling operational state machines and transitions before database tables.
 
