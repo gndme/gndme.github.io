@@ -1,26 +1,27 @@
 # gndme — Lợi Mai Công Trung
 
-> Lợi Mai Công Trung, known online as **gndme** (`TrungLMC`), is a Vietnamese independent systems architect, brand founder, and Computer Science alumnus of the University of Information Technology - VNUHCM (UIT). He builds workflow-first Business Operating Systems for hardware repair, niche commerce, manufacturing, and legal-service operations.
+> Lợi Mai Công Trung, known online as **gndme** (`TrungLMC`), is a Vietnamese independent systems architect, brand founder, and Computer Science alumnus of the University of Information Technology - VNUHCM (UIT) based in Ho Chi Minh City. He operates revenue-generating brands (`FIXORY Lab`, `TUCTAC Studio`), builds product/brand ventures (`Arsvix Robotics RPS-01`, `VEXA`), and architects client production operating systems (`TÂN THANH DUNG`, `TT25 Investment Consulting`).
 
 ## Identity & Profile
 
-- [Portfolio Home](https://gndme.github.io/): Overview of Business Operating Systems, founded brands, and enterprise case studies by Lợi Mai Công Trung (gndme).
+- [Portfolio Home](https://gndme.github.io/): Minimalist index of Business Operating Systems, operated brands, and enterprise case studies by Lợi Mai Công Trung (gndme).
 - [About Lợi Mai Công Trung (gndme)](https://gndme.github.io/about.html): Personal identity bridge, UIT background, engineering stack, and direct contact.
-- [GitHub Profile](https://github.com/gndme): Public code repositories and open engineering work for `@gndme`.
+- [GitHub Profile](https://github.com/gndme): Public code repositories including `gndme/RPS-01` and `gndme/SmartPack-Denester`.
 
-## Brands Founded
+## Brands & Ventures
 
-- [Brands Hub](https://gndme.github.io/brands.html): Index of technology brands founded and engineered by gndme.
-- [FIXORY Lab](https://gndme.github.io/brands/fixory-lab/): Repair & custom gaming hardware studio operating on a queue-first Repair Operating System.
-- [TUCTAC Studio](https://gndme.github.io/brands/tuctac-studio/): Niche commerce studio for 3D collectible figure drops, pre-orders, and multi-channel fulfillment.
-- [Arsvix](https://gndme.github.io/brands/arsvix/): Industrial computer vision venture building real-time conveyor inspection, defect ejection, and PLC telemetry.
+- [Brands Hub](https://gndme.github.io/brands.html): Index of brands operated and built by gndme.
+- [FIXORY Lab](https://gndme.github.io/brands/fixory-lab/): Self-funded gaming hardware repair & 3D-resin scroll-wheel studio operating across 2 HCMC labs (`fixorylab.vn`, Repair OS V2: 24 backend modules, 21 build-time invariants, WebHID gear tools, 250 SSG pages, 657 logged orders).
+- [TUCTAC Studio](https://gndme.github.io/brands/tuctac-studio/): Self-funded D2C 1/12 collectible figure & wired soft-goods studio operating since 2022 (`tuctac.net`, Commerce OS v5.0: 20 FastAPI routers, 4-gate deploy pipeline across 274+ live orders, VND/USD checkout, Kubelka-Munk paint mixer).
+- [Arsvix Robotics (RPS-01)](https://gndme.github.io/brands/arsvix/): Modular 6-DOF desktop robotic arm R&D (`github.com/gndme/RPS-01`, pre-prototype V0 Three.js/SciPy FK/IK simulation & SOLIDWORKS COM CAD verified, Eye-to-Hand OpenCV calibration, Gate G6 chemical safety blocked).
+- [VEXA](https://gndme.github.io/brands/vexa/): Smart glazing & PDLC electric film brand paired with VSION (Korea) technology, currently pre-launch with bilingual VI/EN platform, interactive optical `SpecEngine`, and internal CRM built by gndme.
 
 ## Enterprise Case Studies
 
 - [Case Studies Hub](https://gndme.github.io/case-studies.html): Production operating system case studies across four operational domains.
-- [FIXORY Lab Case Study](https://gndme.github.io/case-studies/fixory-lab/): 9-module queue-first Repair OS across 2 labs and 12 technical states.
+- [FIXORY Lab Case Study](https://gndme.github.io/case-studies/fixory-lab/): Queue-first Repair OS V2 across 2 labs, 12 technical states, WebHID diagnostics, and public tracking.
 - [TUCTAC Studio Case Study](https://gndme.github.io/case-studies/tuctac-studio/): Collector storefront and Studio OS for scarce-drop reservations and fulfillment.
-- [TÂN THANH DUNG Case Study](https://gndme.github.io/case-studies/tan-thanh-dung/): Connected public website and PlasticApp Manufacturing OS across 2 warehouses and 10 injection-molding machines.
+- [TÂN THANH DUNG Case Study](https://gndme.github.io/case-studies/tan-thanh-dung/): Connected corporate website and PlasticApp Manufacturing OS across 2 warehouses and 10 injection-molding machines.
 - [TT25 Investment Consulting Case Study](https://gndme.github.io/case-studies/tt25/): 12-module Immigration & Investment Service OS with SLA Command Center and 5-stage case workflow.
 
 ## Engineering Journal
