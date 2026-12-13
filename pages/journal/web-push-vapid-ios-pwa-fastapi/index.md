@@ -33,6 +33,8 @@ toc:
     label: "Service Worker Push Handler & iOS App Badge"
   - id: "production-pitfalls"
     label: "Production Pitfalls: 410 Gone, Claims & Payload Limits"
+  - id: "production-proof"
+    label: "Production Proof: TUCTAC Studio & FIXORY Lab"
   - id: "faq"
     label: "Frequently Asked Questions"
 faq:
@@ -171,3 +173,8 @@ self.addEventListener("notificationclick", (event) => {
 - **Format `vapid_claims["sub"]` properly:** Apple's Web Push endpoint rejects malformed `sub` claims. Always use a valid `mailto:` address or `https://` origin.
 - **Keep payloads compact (~4 KB limit):** Send only the notification title, short summary, target route, and badge count; let the client fetch full record details when the user taps the notification.
 - **Clear the badge on app resume:** On the client window, call `navigator.clearAppBadge?.()` on `visibilitychange` when `document.visibilityState === "visible"` once pending items are acknowledged.
+
+## PRODUCTION PROOF: TUCTAC STUDIO & FIXORY LAB. {#production-proof}
+
+- **TUCTAC Studio ([tuctac.net](https://tuctac.net)):** Uses FastAPI `PyWebPush` (VAPID) and iOS App Badge inside its installable mobile operations PWA, replacing third-party notification channels across admin, sales, warehouse, and marketing roles ([Case Study →](/case-studies/tuctac-studio/)).
+- **FIXORY Lab ([fixorylab.vn](https://fixorylab.vn)):** Dispatches background Web Push notifications over iOS APNs and Android FCM alongside Telegram summaries for repair queue and bench updates across 2 Ho Chi Minh City labs ([Case Study →](/case-studies/fixory-lab/)).
