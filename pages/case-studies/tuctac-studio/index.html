@@ -32,7 +32,7 @@ status_value: "PRODUCTION"
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../../styles/style.css?v=7.1.1">
+    <link rel="stylesheet" href="../../styles/style.css?v=7.2.0">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -95,7 +95,6 @@ status_value: "PRODUCTION"
                     </p>
                     <div class="case-actions">
                         <a class="case-button case-button--primary" href="https://tuctac.net" target="_blank" rel="noopener noreferrer">VISIT TUCTAC.NET ↗</a>
-                        <a class="case-button" href="https://admin.tuctac.net" target="_blank" rel="noopener noreferrer">OPEN ADMIN ↗</a>
                         <a class="case-button" href="#commerce-proof">VIEW COMMERCE OS ↓</a>
                     </div>
                 </div>
@@ -120,13 +119,15 @@ status_value: "PRODUCTION"
                 <div><dt>OPERATING ROLES</dt><dd>4 role-based workspaces</dd></div>
             </dl>
 
+            <div class="verify-strip" aria-label="Live verification links">
+                <span class="verify-strip-label">VERIFY LIVE</span>
+                <a class="verify-link verify-link--live" href="https://tuctac.net" target="_blank" rel="noopener noreferrer">tuctac.net ↗</a>
+            </div>
+
             <figure class="case-media case-media--lead">
                 <div class="screenshot-bar">
-                    <div class="screenshot-dots" aria-hidden="true">
-                        <span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span>
-                    </div>
                     <span>PUBLIC STOREFRONT // TUCTAC.NET</span>
-                    <span>01 / 03</span>
+                    <span class="screenshot-zoom-hint">01 / 03 · CLICK TO ZOOM</span>
                 </div>
                 <img src="../../assets/images/case-studies/tuctac-studio/public-storefront.webp" alt="TUCTAC Studio public storefront presenting 1/12 collectible releases with VND and USD pricing" width="1440" height="900" loading="eager">
                 <figcaption>The collector-facing storefront turns In-Stock and Pre-Order 1/12 releases into a focused product experience with multi-currency pricing and country-aware shipping.</figcaption>
@@ -176,11 +177,8 @@ status_value: "PRODUCTION"
                 <p class="case-section-lede">The internal Operations Console (installable as an iOS/Android PWA) separates access across 4 roles—admin, sales, warehouse, and marketing—unifying products, variants, OrderFSM orders, CRM, inbound/fulfillment, content, and audit logs.</p>
                 <figure class="case-media">
                     <div class="screenshot-bar">
-                        <div class="screenshot-dots" aria-hidden="true">
-                            <span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span>
-                        </div>
                         <span>TUCTAC ADMIN // OPERATIONS OVERVIEW</span>
-                        <span>02 / 03</span>
+                        <span class="screenshot-zoom-hint">02 / 03 · CLICK TO ZOOM</span>
                     </div>
                     <img src="../../assets/images/case-studies/tuctac-studio/operations-overview.webp" alt="TUCTAC Admin Operations Console overview with inventory, order queues, and role-based navigation" width="1440" height="900" loading="lazy">
                     <figcaption>Unified internal console managing variants, orders, inventory, fulfillment, content, and audit history across four operator roles.</figcaption>
@@ -200,11 +198,8 @@ status_value: "PRODUCTION"
                 </ol>
                 <figure class="case-media">
                     <div class="screenshot-bar">
-                        <div class="screenshot-dots" aria-hidden="true">
-                            <span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span>
-                        </div>
                         <span>TUCTAC ADMIN // ORDER FULFILLMENT</span>
-                        <span>03 / 03</span>
+                        <span class="screenshot-zoom-hint">03 / 03 · CLICK TO ZOOM</span>
                     </div>
                     <img src="../../assets/images/case-studies/tuctac-studio/fulfillment-workflow.webp" alt="TUCTAC Admin order fulfillment queue showing OrderFSM states and shipment actions" width="1440" height="900" loading="lazy">
                     <figcaption>OrderFSM enforces canonical state transitions (returning HTTP 409 Conflict on invalid moves) and normalizes legacy order structures.</figcaption>
@@ -274,12 +269,9 @@ status_value: "PRODUCTION"
                 </div>
             </section>
 
-            <section class="case-next case-next--links">
-                <span>EXPLORE THE LIVE ECOSYSTEM</span>
-                <div>
-                    <a href="https://tuctac.net" target="_blank" rel="noopener noreferrer">TUCTAC.NET ↗</a>
-                    <a href="https://admin.tuctac.net" target="_blank" rel="noopener noreferrer">ADMIN.TUCTAC.NET ↗</a>
-                </div>
+            <section class="case-next">
+                <span>EXPLORE THE LIVE STOREFRONT</span>
+                <a href="https://tuctac.net" target="_blank" rel="noopener noreferrer">TUCTAC.NET ↗</a>
             </section>
 
     {% include site-shell-end.html %}
