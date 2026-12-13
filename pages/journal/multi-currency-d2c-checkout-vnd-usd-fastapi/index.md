@@ -22,7 +22,7 @@ keywords:
   - server-authoritative pricing
   - public order tracking PII masking
   - D2C payment rails
-direct_answer_heading: "HOW DO YOU BUILD A MULTI-CURRENCY D2C CHECKOUT FOR BOTH VND AND USD?"
+direct_answer_heading: "How Do You Build a Multi-Currency D2C Checkout for Both VND and USD?"
 direct_answer: "Resolve market currency and country-aware shipping strictly on the backend (CurrencyResolver and PricingService), freeze the chosen currency and server-computed totals onto the order record at checkout creation, route QR bank transfer receipts and PayPal/Stripe webhooks into one OrderFSM verification state, and mask customer PII on public tracking endpoints."
 toc:
   - id: "one-order-model"
@@ -56,7 +56,7 @@ related_next_url: "/journal/prevent-overselling-15-minute-checkout-hold-postgres
 related_next_cta: "READ 15-MINUTE CHECKOUT HOLDS →"
 ---
 
-## ONE ORDER MODEL FOR DOMESTIC (VND) & GLOBAL (USD) BUYERS. {#one-order-model}
+## One Order Model for Domestic (VND) & Global (USD) Buyers {#one-order-model}
 
 Running a direct-to-collector studio out of Ho Chi Minh City means serving two distinct checkout behaviors on the same catalog:
 
@@ -65,7 +65,7 @@ Running a direct-to-collector studio out of Ho Chi Minh City means serving two d
 
 Splitting these into two separate codebases doubles catalog and inventory maintenance. Instead, keep one unified order pipeline where currency, shipping calculation, and payment rails are cleanly parameterized.
 
-## SERVER-AUTHORITATIVE PRICING & COUNTRY-AWARE SHIPPING. {#server-pricing}
+## Server-Authoritative Pricing & Country-Aware Shipping {#server-pricing}
 
 Never accept `subtotal`, `shipping_fee`, or `total` from the client payload. A dedicated `CurrencyResolver` and `PricingService` should resolve the market from the destination country and compute totals from authoritative variant prices:
 
@@ -114,7 +114,7 @@ def compute_order_totals(
 
 Freezing `currency`, `subtotal`, `shipping_fee`, and `total` onto the order row at creation guarantees that future catalog price edits never mutate historical accounting records.
 
-## UNIFYING QR BANK TRANSFER, PAYPAL & STRIPE RECEIPTS. {#payment-rails}
+## Unifying QR Bank Transfer, PayPal & Stripe Receipts {#payment-rails}
 
 Once totals are locked, each payment rail feeds into the same `OrderFSM`:
 
@@ -123,7 +123,7 @@ Once totals are locked, each payment rail feeds into the same `OrderFSM`:
 
 From `Confirmed` onward (`Packing → Shipping → Completed`), warehouse and shipping workflows remain identical regardless of how the buyer paid.
 
-## PUBLIC ORDER TRACKING WITH SERVER-SIDE PII MASKING. {#pii-masking}
+## Public Order Tracking with Server-Side PII Masking {#pii-masking}
 
 D2C buyers frequently check production and shipping status without wanting to create an account. A public tracking endpoint can safely serve order milestones if the server masks personally identifiable information (PII) before serialization:
 
@@ -149,7 +149,7 @@ def serialize_public_tracking(order: dict) -> dict:
 
 Masking on the server ensures guest visitors see real fulfillment progress while customer names, full phone numbers, and street addresses never leave the backend.
 
-## PRODUCTION PROOF: TUCTAC STUDIO & FIXORY LAB. {#production-proof}
+## Production Proof: TUCTAC Studio & FIXORY Lab {#production-proof}
 
 - **TUCTAC Studio ([tuctac.net](https://tuctac.net)):** Operating since 2020 for Vietnam (VND via QR bank transfer + receipt upload) and global collectors (USD via PayPal & Stripe), with country-aware shipping calculation and server-side PII-masked public order tracking ([Case Study →](/case-studies/tuctac-studio/)).
 - **FIXORY Lab ([fixorylab.vn/store](https://fixorylab.vn/store) & [fixorylab.vn/tracking](https://fixorylab.vn/tracking)):** Runs a Three.js 3D-resin scroll wheel D2C storefront with VietQR checkout and live public order tracking exposing check-in photos, pre/post hardware diagnostics, and quote approvals across 2 HCMC labs ([Case Study →](/case-studies/fixory-lab/)).

@@ -2005,36 +2005,47 @@ button:focus-visible {
     margin: 0 auto;
 }
 
+main.journal-article .breadcrumbs {
+    max-width: 760px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
 .journal-article-header {
-    padding: var(--space-48) 0 var(--space-40);
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 36px 0 28px;
 }
 
 .journal-article-header h1 {
-    max-width: 940px;
-    margin-bottom: var(--space-24);
+    max-width: 760px;
+    margin: 10px 0 18px;
     font-family: var(--font-heading);
-    font-size: clamp(2.5rem, 7vw, 5.6rem);
-    line-height: 0.98;
-    letter-spacing: -2.5px;
+    font-size: clamp(1.85rem, 3.6vw, 2.75rem);
+    font-weight: 700;
+    line-height: 1.24;
+    letter-spacing: -0.025em;
+    color: var(--text-100);
 }
 
 .journal-article-dek {
-    max-width: 820px;
+    max-width: 720px;
     color: var(--text-high);
-    font-size: clamp(1.05rem, 2vw, 1.25rem);
+    font-size: clamp(1rem, 1.5vw, 1.15rem);
     line-height: 1.7;
 }
 
 .journal-meta {
     display: flex;
     flex-wrap: wrap;
-    gap: var(--space-12) var(--space-24);
-    margin-top: var(--space-32);
-    padding: var(--space-20) 0;
+    align-items: center;
+    gap: 10px 20px;
+    margin-top: 24px;
+    padding: 16px 0;
     border-top: 1px solid var(--border-subtle);
     border-bottom: 1px solid var(--border-subtle);
     color: var(--text-mid);
-    font-size: 0.8rem;
+    font-size: 0.82rem;
 }
 
 .journal-meta strong {
@@ -2042,7 +2053,7 @@ button:focus-visible {
 }
 
 .journal-body {
-    max-width: 820px;
+    max-width: 760px;
     margin: 0 auto var(--space-96);
 }
 
@@ -2051,15 +2062,23 @@ button:focus-visible {
 }
 
 .journal-body h2 {
-    margin-bottom: var(--space-20);
-    color: var(--text-white);
+    margin-bottom: 14px;
+    color: var(--text-100);
     font-family: var(--font-heading);
-    font-size: clamp(1.65rem, 4vw, 2.5rem);
-    line-height: 1.12;
+    font-size: clamp(1.3rem, 2.1vw, 1.65rem);
+    font-weight: 700;
+    line-height: 1.32;
+    letter-spacing: -0.02em;
 }
 
 .journal-body > h2 {
-    margin-top: var(--space-64);
+    margin-top: 48px;
+}
+
+.journal-answer h2 {
+    font-size: 1.05rem;
+    line-height: 1.45;
+    margin-bottom: 8px;
 }
 
 .journal-body h3 {
@@ -2957,7 +2976,7 @@ button:focus-visible {
         grid-template-columns: 1fr;
     }
     .journal-article-header h1 {
-        letter-spacing: -1.5px;
+        letter-spacing: -0.02em;
     }
     .framework-pipeline-shell {
         padding: var(--space-20);

@@ -28,7 +28,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/styles/style.css?v=7.4.3">
+    <link rel="stylesheet" href="/styles/style.css?v=7.5.0">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -100,7 +100,7 @@
 
             <header class="journal-article-header">
                 <div class="case-eyebrow">{{ page.eyebrow }}</div>
-                <h1>{{ page.headline | default: page.title }}</h1>
+                <h1>{{ page.title }}</h1>
                 {% if page.dek %}<p class="journal-article-dek">{{ page.dek }}</p>{% endif %}
                 <div class="journal-meta">
                     <span>{% if page.lang == "vi" %}Tác giả{% else %}By{% endif %} <strong>Lợi Mai Công Trung (gndme)</strong></span>
@@ -141,7 +141,7 @@
 
                 {% if page.faq %}
                 <section id="faq" aria-labelledby="faq-heading" style="margin-top: var(--space-64);">
-                    <h2 id="faq-heading">{% if page.lang == "vi" %}CÂU HỎI THƯỜNG GẶP.{% else %}FREQUENTLY ASKED QUESTIONS.{% endif %}</h2>
+                    <h2 id="faq-heading">{% if page.lang == "vi" %}Câu hỏi thường gặp{% else %}Frequently Asked Questions{% endif %}</h2>
                     <div class="journal-faq-list">
                         {% for item in page.faq %}
                         <div class="journal-faq-item">

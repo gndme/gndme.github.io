@@ -22,7 +22,7 @@ keywords:
   - iOS PWA push notifications
   - navigator.setAppBadge
   - FastAPI PWA without Firebase
-direct_answer_heading: "HOW DO YOU SEND IOS PWA PUSH NOTIFICATIONS & APP BADGES FROM FASTAPI WITHOUT FIREBASE?"
+direct_answer_heading: "How Do You Send iOS PWA Push Notifications & App Badges from FastAPI Without Firebase?"
 direct_answer: "Generate a VAPID key pair, store the browser PushSubscription JSON from pushManager.subscribe() in PostgreSQL, send encrypted payloads from FastAPI using pywebpush (and purge 404/410 Gone endpoints), and call self.registration.showNotification() alongside navigator.setAppBadge() inside your Service Worker push listener."
 toc:
   - id: "ios-pwa-prerequisites"
@@ -56,7 +56,7 @@ related_next_url: "/journal/orderfsm-and-schema-gates/"
 related_next_cta: "READ ORDERFSM & SCHEMA GATES →"
 ---
 
-## IOS SAFARI PWA PREREQUISITES (16.4+). {#ios-pwa-prerequisites}
+## iOS Safari PWA Prerequisites (16.4+) {#ios-pwa-prerequisites}
 
 When operating internal operations consoles at **TUCTAC Studio** and **FIXORY Lab**, staff need instant order and bench alerts on their phones without maintaining native iOS/Android binaries or paying for third-party notification relays. Standard **Web Push (VAPID)** works natively on both Android Chrome and iOS 16.4+ PWAs—provided three strict requirements are met:
 
@@ -77,7 +77,7 @@ When operating internal operations consoles at **TUCTAC Studio** and **FIXORY La
 }
 ```
 
-## SENDING VAPID PUSH NOTIFICATIONS FROM FASTAPI. {#fastapi-pywebpush}
+## Sending VAPID Push Notifications from FastAPI {#fastapi-pywebpush}
 
 On the backend, install `pywebpush` and generate a VAPID key pair once (storing the private key in environment variables—never in source control). When a user subscribes on the frontend via `registration.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey })`, persist the returned JSON (`endpoint` and `keys.p256dh`, `keys.auth`) in PostgreSQL.
 
@@ -124,7 +124,7 @@ def send_push_notification(
         raise
 ```
 
-## SERVICE WORKER PUSH HANDLER & IOS APP BADGE. {#service-worker-badge}
+## Service Worker Push Handler & iOS App Badge {#service-worker-badge}
 
 Inside your Service Worker (`sw.js`), handle both `push` and `notificationclick`. To update the red numeric badge on the iOS/Android Home Screen icon, call `self.navigator.setAppBadge(count)` inside the `push` event before the Service Worker goes idle:
 
@@ -169,14 +169,14 @@ self.addEventListener("notificationclick", (event) => {
 });
 ```
 
-## PRODUCTION PITFALLS: 410 GONE, CLAIMS & PAYLOAD LIMITS. {#production-pitfalls}
+## Production Pitfalls: 410 Gone, Claims & Payload Limits {#production-pitfalls}
 
 - **Always purge `404` / `410` subscriptions:** Browsers rotate or invalidate push endpoints when users clear site data or remove the Home Screen app. Leaving dead rows in PostgreSQL slows down broadcast loops and fills logs with exceptions.
 - **Format `vapid_claims["sub"]` properly:** Apple's Web Push endpoint rejects malformed `sub` claims. Always use a valid `mailto:` address or `https://` origin.
 - **Keep payloads compact (~4 KB limit):** Send only the notification title, short summary, target route, and badge count; let the client fetch full record details when the user taps the notification.
 - **Clear the badge on app resume:** On the client window, call `navigator.clearAppBadge?.()` on `visibilitychange` when `document.visibilityState === "visible"` once pending items are acknowledged.
 
-## PRODUCTION PROOF: TUCTAC STUDIO & FIXORY LAB. {#production-proof}
+## Production Proof: TUCTAC Studio & FIXORY Lab {#production-proof}
 
 - **TUCTAC Studio ([tuctac.net](https://tuctac.net)):** Uses FastAPI `PyWebPush` (VAPID) and iOS App Badge inside its installable mobile operations PWA, replacing third-party notification channels across admin, sales, warehouse, and marketing roles ([Case Study →](/case-studies/tuctac-studio/)).
 - **FIXORY Lab ([fixorylab.vn](https://fixorylab.vn)):** Dispatches background Web Push notifications over iOS APNs and Android FCM alongside Telegram summaries for repair queue and bench updates across 2 Ho Chi Minh City labs ([Case Study →](/case-studies/fixory-lab/)).

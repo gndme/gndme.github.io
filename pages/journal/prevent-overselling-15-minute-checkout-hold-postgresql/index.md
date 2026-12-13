@@ -22,7 +22,7 @@ keywords:
   - limited drop e-commerce architecture
   - FastAPI checkout reservation
   - SELECT FOR UPDATE inventory
-direct_answer_heading: "HOW DO YOU PREVENT OVERSELLING DURING A LIMITED D2C DROP?"
+direct_answer_heading: "How Do You Prevent Overselling During a Limited D2C Drop?"
 direct_answer: "Lock the variant inventory row inside a PostgreSQL transaction using SELECT ... FOR UPDATE, verify available stock against active unexpired reservations, insert a 15-minute server-timestamped hold row, and run a periodic or lazy expiration sweep that marks unpaid holds as expired once expires_at passes."
 toc:
   - id: "why-client-timers-fail"
@@ -56,13 +56,13 @@ related_next_url: "/journal/multi-currency-d2c-checkout-vnd-usd-fastapi/"
 related_next_cta: "READ MULTI-CURRENCY CHECKOUT →"
 ---
 
-## WHY CLIENT-SIDE CART TIMERS FAIL ON LIMITED DROPS. {#why-client-timers-fail}
+## Why Client-Side Cart Timers Fail on Limited Drops {#why-client-timers-fail}
 
 At **TUCTAC Studio** (operating since 2020 at `tuctac.net`), limited collectible figure drops and custom resin parts attract concentrated checkout traffic within minutes. If inventory is checked with a plain `SELECT available_qty` followed by an `UPDATE` in separate queries, two concurrent buyers can read `available_qty = 1` at the same time and both succeed—creating an oversell that forces manual refunds.
 
 To eliminate race conditions without overcomplicating infrastructure, the reservation boundary belongs inside **PostgreSQL** and **server-synchronized checkout sessions**.
 
-## ATOMIC ROW LOCKING & RESERVATION SCHEMA IN POSTGRESQL. {#postgresql-row-locking}
+## Atomic Row Locking & Reservation Schema in PostgreSQL {#postgresql-row-locking}
 
 Separate physical stock from temporary checkout holds so you never lose track of what is actually on the shelf versus what is mid-payment:
 
@@ -91,7 +91,7 @@ CREATE INDEX idx_checkout_holds_active
     WHERE status = 'active';
 ```
 
-## SERVER-SYNCHRONIZED 15-MINUTE HOLD & EXPIRATION SWEEP. {#expiration-sweep}
+## Server-Synchronized 15-Minute Hold & Expiration Sweep {#expiration-sweep}
 
 When a buyer starts checkout, the backend opens a transaction, locks the variant row with `FOR UPDATE`, expires any stale holds, computes remaining available units, and creates a **15-minute hold** whose `expires_at` is returned to the client for display:
 
@@ -161,11 +161,11 @@ def reserve_variant_for_checkout(
 
 In addition to the inline cleanup before allocation, run a lightweight background sweep every minute to mark overdue holds as `expired` and transition abandoned `New` orders to `Cancelled` via your `OrderFSM`.
 
-## HANDLING IN-STOCK VS. PRE-ORDER VARIANTS. {#instock-vs-preorder}
+## Handling In-Stock vs. Pre-Order Variants {#instock-vs-preorder}
 
 A studio catalog often mixes **In-Stock** items (strictly bounded by `stock_on_hand`) with **Pre-Order** items (produced to order within a batch window). Keeping `fulfillment_mode` explicit on the variant lets the exact same checkout flow enforce hard stock locks for `in_stock` SKUs while accepting `pre_order` reservations cleanly without duplicate checkout code paths.
 
-## PRODUCTION PROOF: TUCTAC STUDIO & FIXORY LAB. {#production-proof}
+## Production Proof: TUCTAC Studio & FIXORY Lab {#production-proof}
 
 - **TUCTAC Studio ([tuctac.net](https://tuctac.net)):** Self-funded D2C 1/12 collectible figure & wired soft-goods studio operating since 2020. Runs this exact 15-minute server-synchronized checkout hold alongside `OrderFSM`, In-Stock/Pre-Order variant tracking, and a 4-gate pre-deploy schema validation pipeline ([Case Study →](/case-studies/tuctac-studio/)).
 - **FIXORY Lab ([fixorylab.vn/store](https://fixorylab.vn/store)):** Self-funded gaming gear repair & custom 3D-resin scroll wheel studio across 2 Ho Chi Minh City labs. Enforces atomic parts reservation-to-consumption transitions (`RESERVED → CONSUMED`) and custom 3D-resin D2C orders behind 21 automated build-time logic invariants ([Case Study →](/case-studies/fixory-lab/)).
