@@ -33,7 +33,7 @@ toc:
   - id: "he-thong-truoc-ai"
     label: "Tại sao dùng AI mà không có tư duy hệ thống chỉ tạo thêm hỗn loạn"
   - id: "nguoi-chu-giu-gi"
-    label: "Người chủ giữ gì — và phần mềm cùng công cụ gánh gì?"
+    label: "Người chủ giữ gì, phần mềm và công cụ gánh gì?"
   - id: "bang-chung-thuc-te"
     label: "Bằng chứng vận hành thực tế: FIXORY Lab & TUCTAC Studio"
   - id: "faq"
