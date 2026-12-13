@@ -2058,6 +2058,10 @@ button:focus-visible {
     line-height: 1.12;
 }
 
+.journal-body > h2 {
+    margin-top: var(--space-64);
+}
+
 .journal-body h3 {
     margin: var(--space-32) 0 var(--space-12);
     color: var(--accent-lime);

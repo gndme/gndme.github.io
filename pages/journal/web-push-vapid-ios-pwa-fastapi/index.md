@@ -54,8 +54,7 @@ related_next_url: "/journal/orderfsm-and-schema-gates/"
 related_next_cta: "READ ORDERFSM & SCHEMA GATES →"
 ---
 
-<section>
-<h2 id="ios-pwa-prerequisites">IOS SAFARI PWA PREREQUISITES (16.4+).</h2>
+## IOS SAFARI PWA PREREQUISITES (16.4+). {#ios-pwa-prerequisites}
 
 When operating internal operations consoles at **TUCTAC Studio** and **FIXORY Lab**, staff need instant order and bench alerts on their phones without maintaining native iOS/Android binaries or paying for third-party notification relays. Standard **Web Push (VAPID)** works natively on both Android Chrome and iOS 16.4+ PWAs—provided three strict requirements are met:
 
@@ -74,10 +73,7 @@ When operating internal operations consoles at **TUCTAC Studio** and **FIXORY La
 }
 ```
 
-</section>
-
-<section>
-<h2 id="fastapi-pywebpush">SENDING VAPID PUSH NOTIFICATIONS FROM FASTAPI.</h2>
+## SENDING VAPID PUSH NOTIFICATIONS FROM FASTAPI. {#fastapi-pywebpush}
 
 On the backend, install `pywebpush` and generate a VAPID key pair once (storing the private key in environment variables—never in source control). When a user subscribes on the frontend via `registration.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey })`, persist the returned JSON (`endpoint` and `keys.p256dh`, `keys.auth`) in PostgreSQL.
 
@@ -124,10 +120,7 @@ def send_push_notification(
         raise
 ```
 
-</section>
-
-<section>
-<h2 id="service-worker-badge">SERVICE WORKER PUSH HANDLER &amp; IOS APP BADGE.</h2>
+## SERVICE WORKER PUSH HANDLER & IOS APP BADGE. {#service-worker-badge}
 
 Inside your Service Worker (`sw.js`), handle both `push` and `notificationclick`. To update the red numeric badge on the iOS/Android Home Screen icon, call `self.navigator.setAppBadge(count)` inside the `push` event before the Service Worker goes idle:
 
@@ -172,14 +165,9 @@ self.addEventListener("notificationclick", (event) => {
 });
 ```
 
-</section>
-
-<section>
-<h2 id="production-pitfalls">PRODUCTION PITFALLS: 410 GONE, CLAIMS &amp; PAYLOAD LIMITS.</h2>
+## PRODUCTION PITFALLS: 410 GONE, CLAIMS & PAYLOAD LIMITS. {#production-pitfalls}
 
 - **Always purge `404` / `410` subscriptions:** Browsers rotate or invalidate push endpoints when users clear site data or remove the Home Screen app. Leaving dead rows in PostgreSQL slows down broadcast loops and fills logs with exceptions.
 - **Format `vapid_claims["sub"]` properly:** Apple's Web Push endpoint rejects malformed `sub` claims. Always use a valid `mailto:` address or `https://` origin.
 - **Keep payloads compact (~4 KB limit):** Send only the notification title, short summary, target route, and badge count; let the client fetch full record details when the user taps the notification.
 - **Clear the badge on app resume:** On the client window, call `navigator.clearAppBadge?.()` on `visibilitychange` when `document.visibilityState === "visible"` once pending items are acknowledged.
-
-</section>
