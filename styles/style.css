@@ -1727,6 +1727,7 @@ button:focus-visible {
 .case-outcome-grid div {
     padding-top: var(--space-16);
     border-top: 1px solid var(--border-subtle);
+    min-width: 0;
 }
 
 .case-outcome-grid strong,
@@ -1737,8 +1738,11 @@ button:focus-visible {
 .case-outcome-grid strong {
     color: var(--accent-lime);
     font-family: var(--font-heading);
-    font-size: 3rem;
-    line-height: 1;
+    font-size: clamp(1.35rem, 2vw, 1.75rem);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    overflow-wrap: break-word;
 }
 
 .case-outcome-grid span,
