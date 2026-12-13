@@ -85,7 +85,7 @@ main_class: "journal-article"
             <header class="journal-article-header">
                 <div class="case-eyebrow">// WORKFLOW ENGINEERING</div>
                 <h1>WORKFLOW BEFORE CRUD.</h1>
-                <p class="journal-article-dek">Business software becomes operational infrastructure only when it understands what must happen next—not merely what records already exist.</p>
+                <p class="journal-article-dek">Business software becomes operational infrastructure only when it models what must happen next, not merely what records already exist.</p>
                 <div class="journal-meta">
                     <span>By <strong>Lợi Mai Công Trung (gndme)</strong></span>
                     <span>Published <time datetime="2026">2026</time></span>
@@ -111,15 +111,15 @@ main_class: "journal-article"
                 </nav>
 
                 <section>
-                    <h2 id="crud-is-necessary">CRUD IS NECESSARY. IT IS NOT THE OPERATING MODEL.</h2>
-                    <p>Most business applications begin with nouns: customers, orders, documents, products, employees, and invoices. The team creates one table for each noun and then generates screens to create, view, edit, and delete records. This is useful foundation work, but it describes storage—not operations.</p>
+                    <h2 id="crud-is-necessary">WHY CRUD TABLES ALONE FALL SHORT.</h2>
+                    <p>Most business applications begin with nouns: customers, orders, documents, products, employees, and invoices. The team creates one table for each noun and then generates screens to create, view, edit, and delete records. This is useful foundation work, but it describes storage, not operations.</p>
                     <p>A business does not move forward because a record exists. It moves because somebody reviews it, approves it, rejects it, requests missing evidence, assigns an owner, meets a deadline, or hands work to the next role. When software models only the nouns, these decisions escape into chat messages, spreadsheets, phone calls, memory, and handwritten notes.</p>
                     <p>The database may look complete while the operation remains invisible. Managers can see that an order exists but cannot reliably answer: Who owns it now? What is blocking it? How long has it been waiting? Which transition is allowed next? What proof is required before the work is considered done?</p>
                 </section>
 
                 <section>
                     <h2 id="operational-truth">START WITH OPERATIONAL TRUTH.</h2>
-                    <p>Before I design a module, I map the actual movement of work. The model starts with five questions. These questions are deliberately independent of frameworks, UI components, and database technology.</p>
+                    <p>Before I design a module, I map the actual movement of work. The model starts with six questions that stay independent of frameworks, UI components, and database technology.</p>
                     <div class="journal-principles">
                         <article><h3>STATE</h3><p>What condition is the case, order, device, or production job in right now?</p></article>
                         <article><h3>TRANSITION</h3><p>What event is allowed to move it forward, backward, or into an exception path?</p></article>
@@ -140,7 +140,7 @@ main_class: "journal-article"
 
                 <section>
                     <h2 id="auditability">AUDITABILITY IS A PRODUCT FEATURE.</h2>
-                    <p>When transitions are first-class events, the system can record who acted, when the action occurred, what changed, and which evidence supported the decision. This creates an audit trail as a natural consequence of the workflow rather than as a separate reporting feature added later.</p>
+                    <p>When transitions are first-class events, the system can record who acted, when the action occurred, what changed, and which evidence supported the decision. This creates an audit trail as a natural consequence of the workflow instead of a separate reporting feature added later.</p>
                     <p>That history improves more than compliance. It makes operational problems diagnosable. A team can distinguish active work from waiting, identify repeated bottlenecks, compare promised and actual turnaround, and understand why an exception occurred. Automated checks also work more safely because recommendations are grounded in explicit state, permissions, and process context instead of loosely interpreting a collection of rows.</p>
                 </section>
 
@@ -154,7 +154,7 @@ main_class: "journal-article"
                         <li>Design queues and case views around the next action. CRUD screens remain available for maintenance and reference.</li>
                         <li>Record transition events in an append-friendly audit history and derive operational analytics from those events.</li>
                     </ol>
-                    <p>This sequence does not eliminate CRUD. It puts CRUD in its correct place: beneath the workflow, supporting it rather than defining the product.</p>
+                    <p>This sequence does not eliminate CRUD. It puts CRUD in its proper place: beneath the workflow, supporting it while letting state rules define the product.</p>
                 </section>
 
                 <section>
@@ -167,7 +167,7 @@ main_class: "journal-article"
                     <span class="journal-author-label">About the Author</span>
                     <span class="journal-author-name">Lợi Mai Công Trung · gndme</span>
                     <p class="journal-author-bio">Independent systems architect and founder in Ho Chi Minh City (Computer Science background, UIT – VNUHCM), building workflow-first operating systems across repair, commerce, manufacturing, and services.</p>
-                    <p class="journal-author-bio" lang="vi">Tác giả: <strong>Lợi Mai Công Trung (gndme)</strong> — kiến trúc sư hệ thống phần mềm vận hành và nhà sáng lập các thương hiệu tại TP.HCM.</p>
+                    <p class="journal-author-bio" lang="vi">Tác giả: <strong>Lợi Mai Công Trung (gndme)</strong>, kiến trúc sư hệ thống phần mềm vận hành và nhà sáng lập các thương hiệu tại TP.HCM.</p>
                     <div class="journal-author-links">
                         <a href="../../about.html">About &amp; Biography →</a>
                         <a href="https://github.com/gndme" target="_blank" rel="noopener noreferrer">github.com/gndme ↗</a>

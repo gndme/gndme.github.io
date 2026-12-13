@@ -47,7 +47,7 @@ faq:
   - q: "How does PostgreSQL SELECT FOR UPDATE handle concurrent requests?"
     a: "SELECT ... FOR UPDATE acquires a row-level lock on the target variant row until the transaction commits or rolls back, forcing concurrent checkout requests for the same SKU to execute sequentially."
 author_bio: "Independent systems architect and founder in Ho Chi Minh City (Computer Science background, UIT – VNUHCM), operating TUCTAC Studio (since 2020) and FIXORY Lab on custom FastAPI + PostgreSQL systems."
-author_vi: "Tác giả: <strong>Lợi Mai Công Trung (gndme)</strong> — trực tiếp thiết kế kiến trúc checkout giữ chỗ 15 phút và vận hành hệ thống D2C tại TUCTAC Studio (từ 2020)."
+author_vi: "Tác giả: <strong>Lợi Mai Công Trung (gndme)</strong>, trực tiếp thiết kế kiến trúc checkout giữ chỗ 15 phút và vận hành hệ thống D2C tại TUCTAC Studio (từ 2020)."
 related_kicker: "RELATED CASE STUDY"
 related_title: "TUCTAC Studio Commerce & Studio OS"
 related_url: "/case-studies/tuctac-studio/"
@@ -58,7 +58,7 @@ related_next_cta: "READ MULTI-CURRENCY CHECKOUT →"
 
 ## Why Client-Side Cart Timers Fail on Limited Drops {#why-client-timers-fail}
 
-At **TUCTAC Studio** (operating since 2020 at `tuctac.net`), limited collectible figure drops and custom resin parts attract concentrated checkout traffic within minutes. If inventory is checked with a plain `SELECT available_qty` followed by an `UPDATE` in separate queries, two concurrent buyers can read `available_qty = 1` at the same time and both succeed—creating an oversell that forces manual refunds.
+At **TUCTAC Studio** (operating since 2020 at `tuctac.net`), limited collectible figure drops and custom resin parts attract concentrated checkout traffic within minutes. If inventory is checked with a plain `SELECT available_qty` followed by an `UPDATE` in separate queries, two concurrent buyers can read `available_qty = 1` at the same time and both succeed, creating an oversell that forces manual refunds.
 
 To eliminate race conditions without overcomplicating infrastructure, the reservation boundary belongs inside **PostgreSQL** and **server-synchronized checkout sessions**.
 

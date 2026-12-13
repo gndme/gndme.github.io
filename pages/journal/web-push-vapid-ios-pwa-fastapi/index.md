@@ -11,8 +11,8 @@ title: "Web Push (VAPID) & iOS PWA App Badge with FastAPI (No Firebase)"
 headline: "WEB PUSH (VAPID) & IOS PWA APP BADGE WITH FASTAPI (NO FIREBASE)."
 breadcrumb: "Web Push (VAPID) & iOS PWA"
 eyebrow: "// BACKEND & PWA · FASTAPI · PYWEBPUSH"
-dek: "How to ship reliable background push notifications and iOS Home Screen app badges from a FastAPI backend using VAPID and pywebpush—without Firebase or third-party push SDKs."
-description: "Complete production pattern for Web Push (VAPID) and iOS Safari 16.4+ PWA App Badges using Python FastAPI, pywebpush, and a Service Worker—no Firebase required."
+dek: "How to ship reliable background push notifications and iOS Home Screen app badges from a FastAPI backend using VAPID and pywebpush, without Firebase or third-party push SDKs."
+description: "Complete production pattern for Web Push (VAPID) and iOS Safari 16.4+ PWA App Badges using Python FastAPI, pywebpush, and a Service Worker without Firebase."
 date_published: "2026"
 date_modified: "2026"
 article_section: "Backend & PWA Engineering"
@@ -47,7 +47,7 @@ faq:
   - q: "How do I clear the iOS PWA App Badge when the user opens the app?"
     a: "Call navigator.clearAppBadge() (wrapped in a feature check) when the installed PWA opens or gains focus, or set navigator.setAppBadge(0) after the user reads the pending items."
 author_bio: "Independent systems architect and founder in Ho Chi Minh City (Computer Science background, UIT – VNUHCM), running production Web Push (APNs/FCM) in FastAPI across TUCTAC Studio and FIXORY Lab."
-author_vi: "Tác giả: <strong>Lợi Mai Công Trung (gndme)</strong> — triển khai trực tiếp Web Push (VAPID) và PWA cho hệ thống vận hành thực tế tại TUCTAC Studio và FIXORY Lab."
+author_vi: "Tác giả: <strong>Lợi Mai Công Trung (gndme)</strong>, triển khai trực tiếp Web Push (VAPID) và PWA cho hệ thống vận hành thực tế tại TUCTAC Studio và FIXORY Lab."
 related_kicker: "RELATED CASE STUDY"
 related_title: "TUCTAC Studio Commerce & Studio OS"
 related_url: "/case-studies/tuctac-studio/"
@@ -58,7 +58,7 @@ related_next_cta: "READ ORDERFSM & SCHEMA GATES →"
 
 ## iOS Safari PWA Prerequisites (16.4+) {#ios-pwa-prerequisites}
 
-When operating internal operations consoles at **TUCTAC Studio** and **FIXORY Lab**, staff need instant order and bench alerts on their phones without maintaining native iOS/Android binaries or paying for third-party notification relays. Standard **Web Push (VAPID)** works natively on both Android Chrome and iOS 16.4+ PWAs—provided three strict requirements are met:
+When operating internal operations consoles at **TUCTAC Studio** and **FIXORY Lab**, staff need instant order and bench alerts on their phones without maintaining native iOS/Android binaries or paying for third-party notification relays. Standard **Web Push (VAPID)** works natively on both Android Chrome and iOS 16.4+ PWAs, provided three strict requirements are met:
 
 1. **HTTPS everywhere:** `serviceWorker` registration and `pushManager` require a valid TLS origin (or `localhost` in development).
 2. **Standalone Web App Manifest:** Your `manifest.json` must declare `"display": "standalone"` (or `"fullscreen"`).
@@ -79,7 +79,7 @@ When operating internal operations consoles at **TUCTAC Studio** and **FIXORY La
 
 ## Sending VAPID Push Notifications from FastAPI {#fastapi-pywebpush}
 
-On the backend, install `pywebpush` and generate a VAPID key pair once (storing the private key in environment variables—never in source control). When a user subscribes on the frontend via `registration.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey })`, persist the returned JSON (`endpoint` and `keys.p256dh`, `keys.auth`) in PostgreSQL.
+On the backend, install `pywebpush` and generate a VAPID key pair once (storing the private key in environment variables, never in source control). When a user subscribes on the frontend via `registration.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey })`, persist the returned JSON (`endpoint` and `keys.p256dh`, `keys.auth`) in PostgreSQL.
 
 Here is the minimal production pattern for dispatching a push notification from FastAPI and cleaning up expired endpoints:
 

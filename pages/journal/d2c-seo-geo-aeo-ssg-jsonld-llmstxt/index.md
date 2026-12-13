@@ -47,7 +47,7 @@ faq:
   - q: "How do you keep JSON-LD prices and availability accurate across currencies?"
     a: "Generate JSON-LD Product and Offer blocks directly from the same backend product/variant source of truth that powers checkout, so In-Stock/Pre-Order availability and VND/USD pricing never drift."
 author_bio: "Independent systems architect and founder in Ho Chi Minh City (Computer Science background, UIT – VNUHCM), building both operational software and organic growth engines (SEO/GEO/AEO) for FIXORY Lab and TUCTAC Studio."
-author_vi: "Tác giả: <strong>Lợi Mai Công Trung (gndme)</strong> — trực tiếp thiết kế hệ thống tăng trưởng tự nhiên (SEO · GEO · AEO) gắn liền với vận hành thực tế tại FIXORY Lab và TUCTAC Studio."
+author_vi: "Tác giả: <strong>Lợi Mai Công Trung (gndme)</strong>, trực tiếp thiết kế hệ thống tăng trưởng tự nhiên (SEO · GEO · AEO) gắn liền với vận hành thực tế tại FIXORY Lab và TUCTAC Studio."
 related_kicker: "RELATED CASE STUDY"
 related_title: "FIXORY Lab Repair Operating System"
 related_url: "/case-studies/fixory-lab/"
@@ -64,13 +64,13 @@ Instead of bolting on generic marketing plugins, the public growth layer should 
 
 ## Programmatic SSG Knowledge Hubs for Local & Hardware Niches {#programmatic-ssg}
 
-For hardware repair and custom gear, customers rarely search for a generic service name—they search for a specific mouse model, switch failure, or scroll encoder symptom. At **FIXORY Lab**, the public platform is built with Next.js Static Site Generation (SSG), serving **250 static pages**, **130+ hardware device profiles**, and **36 technical guides and photo-backed case studies** across `/wiki`, `/database/*`, `/failures`, and `/blog`.
+For hardware repair and custom gear, customers rarely search for a generic service name; they search for a specific mouse model, switch failure, or scroll encoder symptom. At **FIXORY Lab**, the public platform is built with Next.js Static Site Generation (SSG), serving **250 static pages**, **130+ hardware device profiles**, and **36 technical guides and photo-backed case studies** across `/wiki`, `/database/*`, `/failures`, and `/blog`.
 
 Because those pages are generated statically from structured device and repair records, they load instantaneously, earn long-tail organic clicks, and route visitors straight into browser hardware diagnostics (`/test-chuot`) or online booking.
 
 ## Structured JSON-LD (Product, Offer & FAQPage) & Dynamic Sitemaps {#structured-jsonld}
 
-Search and answer engines rely on explicit structured data rather than guessing prices or stock availability from raw HTML. Keep JSON-LD synchronized with your backend catalog and dynamic `sitemap.xml`.
+Search and answer engines rely on explicit structured data instead of guessing prices or stock availability from raw HTML. Keep JSON-LD synchronized with your backend catalog and dynamic `sitemap.xml`.
 
 *Reference implementation (sanitized from production architecture; private repository code omitted):*
 

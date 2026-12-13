@@ -119,7 +119,7 @@ main_class: "journal-article"
 
                 <section>
                     <h2 id="why-generic-checkout-breaks">WHY GENERIC STOREFRONTS BREAK ON LIMITED DROPS.</h2>
-                    <p>TUCTAC Studio designs, casts in resin, and tailors wired soft goods for 1/12 scale collectible figures—serving collectors in Vietnam (VND) and internationally (USD) since 2020. Unlike standard retail catalogs, a single studio catalog mixes In-Stock items with Pre-Order releases, multiple payment rails (QR bank transfer with receipt upload, PayPal, and Stripe), and multi-year legacy order records.</p>
+                    <p>TUCTAC Studio designs, casts in resin, and tailors wired soft goods for 1/12 scale collectible figures, serving collectors in Vietnam (VND) and internationally (USD) since 2020. Unlike standard retail catalogs, a single studio catalog mixes In-Stock items with Pre-Order releases, multiple payment rails (QR bank transfer with receipt upload, PayPal, and Stripe), and multi-year legacy order records.</p>
                     <p>When order status is just a mutable string column and pricing is trusted from the client cart, two failure modes appear quickly: overselling during checkout spikes and breaking old order pages when new backend code deploys.</p>
                 </section>
 
@@ -144,10 +144,10 @@ main_class: "journal-article"
                     <p>When a studio operates continuously across multiple years, live PostgreSQL tables accumulate polymorphic legacy records. Changing a Pydantic response model without checking historical rows can break production views immediately after restart.</p>
                     <p>Every TUCTAC production release therefore runs through a 4-gate deployment script:</p>
                     <ol>
-                        <li><strong>Gate 1 — Build Verification:</strong> Confirm both Next.js apps (storefront and operations console) compile cleanly.</li>
-                        <li><strong>Gate 2 — Live Schema Compatibility:</strong> Scan and validate live PostgreSQL order records against the target Pydantic schemas to guarantee backward compatibility before touching running processes.</li>
-                        <li><strong>Gate 3 — Revenue-Path Smoke Tests:</strong> Verify core storefront and checkout routes respond as expected.</li>
-                        <li><strong>Gate 4 — Atomic Deploy &amp; Health Check:</strong> Switch the release, synchronize permissions, restart services, and verify post-restart health.</li>
+                        <li><strong>Gate 1: Build Verification.</strong> Confirm both Next.js apps (storefront and operations console) compile cleanly.</li>
+                        <li><strong>Gate 2: Live Schema Compatibility.</strong> Scan and validate live PostgreSQL order records against the target Pydantic schemas to guarantee backward compatibility before touching running processes.</li>
+                        <li><strong>Gate 3: Revenue-Path Smoke Tests.</strong> Verify core storefront and checkout routes respond as expected.</li>
+                        <li><strong>Gate 4: Atomic Deploy &amp; Health Check.</strong> Switch the release, synchronize permissions, restart services, and verify post-restart health.</li>
                     </ol>
                 </section>
 
@@ -155,7 +155,7 @@ main_class: "journal-article"
                     <span class="journal-author-label">About the Author</span>
                     <span class="journal-author-name">Lợi Mai Công Trung · gndme</span>
                     <p class="journal-author-bio">Independent systems architect and founder in Ho Chi Minh City (Computer Science background, UIT – VNUHCM), operating TUCTAC Studio and FIXORY Lab on custom operational software.</p>
-                    <p class="journal-author-bio" lang="vi">Tác giả: <strong>Lợi Mai Công Trung (gndme)</strong> — trực tiếp thiết kế kiến trúc phần mềm và vận hành hệ thống sản xuất, thương mại và sửa chữa tại TP.HCM.</p>
+                    <p class="journal-author-bio" lang="vi">Tác giả: <strong>Lợi Mai Công Trung (gndme)</strong>, trực tiếp thiết kế kiến trúc phần mềm và vận hành hệ thống sản xuất, thương mại và sửa chữa tại TP.HCM.</p>
                     <div class="journal-author-links">
                         <a href="../../about.html">About &amp; Biography →</a>
                         <a href="https://github.com/gndme" target="_blank" rel="noopener noreferrer">github.com/gndme ↗</a>

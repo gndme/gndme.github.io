@@ -14,7 +14,7 @@ title: "Người chủ thế hệ mới: Vận hành đa thương hiệu bằng 
 headline: "NGƯỜI CHỦ THẾ HỆ MỚI: VẬN HÀNH ĐA THƯƠNG HIỆU BẰNG TƯ DUY HỆ THỐNG & ĐÒN BẨY AI."
 breadcrumb: "Người chủ thế hệ mới"
 eyebrow: "// GÓC NHÌN SÁNG LẬP · TECHNICAL FOUNDER & OPERATOR"
-dek: "Tại sao một người chủ thế hệ mới có thể thay thế bộ máy cồng kềnh 10 người ngày xưa—không phải bằng lời hô hào AI, mà bằng sự kết hợp giữa chiến lược vận hành, phần mềm tự xây và đòn bẩy công nghệ."
+dek: "Cách một người chủ thế hệ mới thay thế bộ máy cồng kềnh 10 người ngày xưa bằng chiến lược vận hành, phần mềm tự xây và đòn bẩy công nghệ."
 description: "Góc nhìn thực chiến của Lợi Mai Công Trung (gndme) về mô hình Technical Founder & Operator: kết hợp tư duy hệ thống, phần mềm tự xây và đòn bẩy AI để vận hành FIXORY Lab và TUCTAC Studio tại TP.HCM."
 date_published: "2026"
 date_modified: "2026"
@@ -48,7 +48,7 @@ faq:
   - q: "Tôi có thể đọc bản tiếng Anh của bài viết này ở đâu?"
     a: "Bạn có thể bấm nút EN ở đầu bài viết hoặc truy cập /journal/new-generation-technical-founder/."
 author_bio: "Technical Founder & Operator tại TP.HCM (nền tảng Khoa học Máy tính, UIT – ĐHQG TP.HCM), trực tiếp sáng lập và vận hành FIXORY Lab và TUCTAC Studio."
-author_vi: "Tác giả: <strong>Lợi Mai Công Trung (gndme)</strong> — Technical Founder &amp; Operator tại TP.HCM, trực tiếp vận hành FIXORY Lab (2 cơ sở) và TUCTAC Studio (từ 2020)."
+author_vi: "Tác giả: <strong>Lợi Mai Công Trung (gndme)</strong>, Technical Founder &amp; Operator tại TP.HCM, trực tiếp vận hành FIXORY Lab (2 cơ sở) và TUCTAC Studio (từ 2020)."
 related_kicker: "ENGLISH VERSION"
 related_title: "The New-Generation Founder (English Essay)"
 related_url: "/journal/new-generation-technical-founder/"
@@ -65,7 +65,7 @@ Với **người chủ thế hệ mới (Technical Founder & Operator)**, cấu 
 
 ## Tại sao dùng AI mà không có tư duy hệ thống chỉ tạo thêm hỗn loạn {#he-thong-truoc-ai}
 
-Rất nhiều người nói về việc dùng AI thay thế nhân sự, nhưng đa số lại đi ngược quy trình: ném công cụ AI vào một đống quy trình rời rạc trên chat và file Excel. Kết quả không phải là tinh gọn, mà là **sai sót xảy ra với tốc độ nhanh hơn**.
+Rất nhiều người nói về việc dùng AI thay thế nhân sự, nhưng đa số lại đi ngược quy trình: ném công cụ AI vào một đống quy trình rời rạc trên chat và file Excel. Kết quả chỉ làm **sai sót xảy ra với tốc độ nhanh hơn**.
 
 Tại các hệ thống tôi trực tiếp xây dựng, thứ tự luôn đi từ gốc lên ngọn:
 
@@ -73,7 +73,7 @@ Tại các hệ thống tôi trực tiếp xây dựng, thứ tự luôn đi t�
 2. **Đóng gói kỷ luật vào phần mềm:** Khi quy tắc nghiệp vụ nằm trong mã nguồn và cơ sở dữ liệu, doanh nghiệp không còn phụ thuộc vào trí nhớ cá nhân.
 3. **Dùng AI làm đòn bẩy tốc độ:** Khi kiến trúc và bài toán đã rõ, các công cụ thế hệ mới giúp rút ngắn thời gian hiện thực hóa tính năng, kiểm thử và xây dựng hệ thống tri thức từ hàng tháng xuống còn vài ngày.
 
-## Người chủ giữ gì — và phần mềm cùng công cụ gánh gì? {#nguoi-chu-giu-gi}
+## Người chủ giữ gì, phần mềm và công cụ gánh gì? {#nguoi-chu-giu-gi}
 
 Người chủ tinh gọn không cố tự động hóa mọi thứ một cách mù quáng, mà phân tách rạch ròi:
 
@@ -82,7 +82,7 @@ Người chủ tinh gọn không cố tự động hóa mọi thứ một cách 
 
 ## Bằng chứng vận hành thực tế: FIXORY Lab & TUCTAC Studio {#bang-chung-thuc-te}
 
-Mô hình này không nằm trên giấy, mà đang chạy thực tế hằng ngày tại TP.HCM trên các thương hiệu tự chủ tài chính:
+Cả hai hệ thống đều đang chạy thực tế hằng ngày tại TP.HCM trên các thương hiệu tự chủ tài chính:
 
 - **FIXORY Lab ([fixorylab.vn](https://fixorylab.vn)):** Vận hành tại **2 cơ sở ở TP.HCM** (Quận 11 và Thảo Điền) trên hệ điều hành sửa chữa tự xây với **24 module backend**, **21 quy tắc bất biến kiểm tra tự động lúc build**, tách bạch quyền duyệt QC độc lập, công cụ đo phần cứng WebHID, trình tùy biến con lăn 3D Three.js và **250 trang tĩnh SSG** (130+ hồ sơ thiết bị, 36 bài kỹ thuật) kéo tăng trưởng tự nhiên ([Xem Case Study →](/case-studies/fixory-lab/)).
 - **TUCTAC Studio ([tuctac.net](https://tuctac.net)):** Studio mô hình sưu tầm 1/12 bán trực tiếp (D2C) từ **năm 2020** cho khách Việt Nam (VND) và quốc tế (USD), vận hành bằng máy trạng thái `OrderFSM`, giữ chỗ checkout 15 phút, quy trình deploy 4 cổng kiểm tra tương thích ngược schema, thông báo Web Push (VAPID) + iOS App Badge và công cụ pha màu sơn Kubelka-Munk chạy offline ([Xem Case Study →](/case-studies/tuctac-studio/)).

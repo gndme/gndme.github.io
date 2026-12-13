@@ -93,7 +93,7 @@ main_class: "journal-article"
             <header class="journal-article-header">
                 <div class="case-eyebrow">// WORKFLOW · FIXORY LAB</div>
                 <h1>WHY QUEUE-FIRST ARCHITECTURE MATTERS IN HARDWARE REPAIR.</h1>
-                <p class="journal-article-dek">A repair order should never disappear into a database. It should remain visible as owned work—with a next action, a clock, and proof of completion.</p>
+                <p class="journal-article-dek">A repair order should never disappear into a database. It should remain visible as owned work, with a next action, a clock, and proof of completion.</p>
                 <div class="journal-meta">
                     <span>By <strong>Lợi Mai Công Trung (gndme)</strong></span>
                     <span>Published <time datetime="2026">2026</time></span>
@@ -104,7 +104,7 @@ main_class: "journal-article"
                 <section class="journal-answer" aria-labelledby="queue-answer">
                     <div class="case-eyebrow">// DIRECT ANSWER</div>
                     <h2 id="queue-answer">WHAT IS QUEUE-FIRST REPAIR ARCHITECTURE?</h2>
-                    <p>Queue-first repair architecture organizes every device around the next required action instead of leaving orders as passive database records. At FIXORY Lab, each repair carries a technical state, accountable owner, SLA position, required evidence, and customer-facing progress—allowing two labs to coordinate daily intake through a controlled state-machine workflow.</p>
+                    <p>Queue-first repair architecture organizes every device around the next required action instead of leaving orders as passive database records. At FIXORY Lab, each repair carries a technical state, accountable owner, SLA position, required evidence, and customer-facing progress, allowing two labs to coordinate daily intake through a controlled state-machine workflow.</p>
                 </section>
 
                 <nav class="journal-toc" aria-label="On this page">
@@ -119,7 +119,7 @@ main_class: "journal-article"
                 </nav>
 
                 <section>
-                    <h2 id="invisible-work">THE FAILURE MODE IS NOT MISSING DATA. IT IS INVISIBLE WORK.</h2>
+                    <h2 id="invisible-work">WHY REPAIR ORDERS STALL IN PRACTICE.</h2>
                     <p>Hardware repair creates a dense chain of small decisions. A device is received with a reported symptom. A technician must reproduce the fault, inspect the hardware, record a diagnosis, estimate parts and labor, wait for approval, perform the repair, measure the result, complete quality control, and hand the device back.</p>
                     <p>A conventional order table can store all of those fields. It still does not guarantee that the next action happens. When responsibility lives in chat threads or personal memory, an order can be technically present in the system while operationally forgotten. The customer asks for an update, the front desk asks the technician, and the technician reconstructs context from messages and bench notes.</p>
                     <p>Across two physical labs handling both individual customer devices and B2B batches, that coordination pattern quickly becomes the bottleneck. The problem is not simply data entry. The problem is deciding which work deserves attention now.</p>
@@ -131,8 +131,8 @@ main_class: "journal-article"
                 </figure>
 
                 <section>
-                    <h2 id="queue-decision-surface">THE QUEUE IS A DECISION SURFACE.</h2>
-                    <p>A queue is more than a filtered list of orders. It is a decision surface that ranks work using operational meaning. An effective repair queue should answer five questions without requiring a meeting:</p>
+                    <h2 id="queue-decision-surface">HOW THE QUEUE RANKS DAILY WORK.</h2>
+                    <p>A queue is more than a filtered list of orders. It ranks active work using operational priority. An effective repair queue should answer five questions without requiring a meeting:</p>
                     <ul>
                         <li>Which devices require action now?</li>
                         <li>Which cases are approaching or violating their promised SLA?</li>
@@ -145,8 +145,8 @@ main_class: "journal-article"
 
                 <section>
                     <h2 id="explicit-states">EXPLICIT STATES CREATE A SHARED LANGUAGE.</h2>
-                    <p>FIXORY Lab uses a controlled state-machine workflow. The value is not a particular state count—it is that front desk staff, technicians, quality control, and customers interpret progress through the same canonical model.</p>
-                    <p>Each state represents a meaningful operational condition, not a decorative label. Transitions can require an assigned technician, customer approval, parts allocation, a diagnostic result, a completed checklist, or a quality-control measurement. Exception paths make waiting visible rather than allowing a stalled device to look like active work.</p>
+                    <p>FIXORY Lab uses a controlled state-machine workflow. The value is not a particular state count; it is that front desk staff, technicians, quality control, and customers interpret progress through the same canonical model.</p>
+                    <p>Each state represents a meaningful operational condition, not a decorative label. Transitions can require an assigned technician, customer approval, parts allocation, a diagnostic result, a completed checklist, or a quality-control measurement. Exception paths make waiting visible so a stalled device never looks like active work.</p>
                     <p>The public tracking experience can then translate internal technical states into language customers understand. Internal detail stays protected, while progress remains transparent. One state machine supports both audiences without exposing customer data or financial information.</p>
                 </section>
 
@@ -154,7 +154,7 @@ main_class: "journal-article"
                     <h2 id="sla-control">SLA CONTROL STARTS BEFORE A DEADLINE IS MISSED.</h2>
                     <p>A useful SLA system does not merely report late cases. It changes priority while there is still time to act. That requires clocks to be attached to workflow conditions, not just to a generic order creation date.</p>
                     <p>The queue can distinguish work that is actively being repaired from time spent waiting for customer approval, a replacement component, or another dependency. This prevents a single “age” number from hiding the real reason for delay. Warning thresholds then surface risk before breach, giving the team a chance to reassign work, contact the customer, or resolve a blocker.</p>
-                    <p>Connecting SLA timers directly to explicit workflow states and timestamps ensures the team sees risk early—and any turnaround metric remains grounded in consistent operational events rather than ambiguous order creation dates.</p>
+                    <p>Connecting SLA timers directly to explicit workflow states and timestamps ensures the team sees risk early, and any turnaround metric remains grounded in consistent operational events instead of ambiguous order creation dates.</p>
                 </section>
 
                 <section>
@@ -177,8 +177,8 @@ main_class: "journal-article"
                 </section>
 
                 <section>
-                    <h2>THE OUTCOME IS OPERATIONAL CALM.</h2>
-                    <p>The most important result of a queue-first system is not another dashboard. It is a shared answer to “what needs attention next?” Devices remain visible, responsibilities remain explicit, and delays become conditions the team can act on rather than surprises discovered through customer follow-up.</p>
+                    <h2>WHAT CHANGES IN DAILY OPERATIONS.</h2>
+                    <p>The most important result of a queue-first system is not another dashboard. It is a shared answer to “what needs attention next?” Devices remain visible, responsibilities remain explicit, and delays become conditions the team can act on early instead of surprises discovered through customer follow-up.</p>
                     <p>That pattern is transferable. Any service operation with incoming cases, specialist work, dependencies, deadlines, and proof of completion can benefit from the same architecture. The exact states will differ. The need to convert passive records into owned work does not.</p>
                 </section>
 
@@ -186,7 +186,7 @@ main_class: "journal-article"
                     <span class="journal-author-label">About the Author</span>
                     <span class="journal-author-name">Lợi Mai Công Trung · gndme</span>
                     <p class="journal-author-bio">Independent systems architect and founder in Ho Chi Minh City (Computer Science background, UIT – VNUHCM), operating FIXORY Lab and TUCTAC Studio on custom operational software.</p>
-                    <p class="journal-author-bio" lang="vi">Tác giả: <strong>Lợi Mai Công Trung (gndme)</strong> — trực tiếp thiết kế và vận hành hệ thống FIXORY Lab (2 cơ sở tại TP.HCM) và TUCTAC Studio.</p>
+                    <p class="journal-author-bio" lang="vi">Tác giả: <strong>Lợi Mai Công Trung (gndme)</strong>, trực tiếp thiết kế và vận hành hệ thống FIXORY Lab (2 cơ sở tại TP.HCM) và TUCTAC Studio.</p>
                     <div class="journal-author-links">
                         <a href="../../about.html">About &amp; Biography →</a>
                         <a href="https://github.com/gndme" target="_blank" rel="noopener noreferrer">github.com/gndme ↗</a>
