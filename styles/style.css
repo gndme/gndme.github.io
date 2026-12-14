@@ -1451,18 +1451,25 @@ button:focus-visible {
     border-right: 0;
 }
 
-.case-facts dt {
+.case-facts dt,
+.case-facts .case-facts-label {
+    display: block;
     margin-bottom: 6px;
     color: var(--text-mid);
-    font-size: 0.75rem;
-    letter-spacing: 1px;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
 }
 
-.case-facts dd {
-    color: var(--text-white);
-    font-size: 0.9rem;
-    font-weight: 700;
-    line-height: 1.45;
+.case-facts dd,
+.case-facts strong {
+    display: block;
+    color: var(--text-100);
+    font-size: 0.92rem;
+    font-weight: 600;
+    line-height: 1.4;
 }
 
 .case-media {
