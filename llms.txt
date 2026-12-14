@@ -2,6 +2,19 @@
 
 > Lợi Mai Công Trung, known online as **gndme** (`TrungLMC`), is a Vietnamese Technical Founder & Operator with a Computer Science background at the University of Information Technology - VNUHCM (UIT), based in Ho Chi Minh City. He operates revenue-generating brands (`FIXORY Lab`, `TUCTAC Studio`), builds product/brand ventures (`Arsvix Robotics RPS-01`, `VEXA`), and architects client production operating systems (`TÂN THANH DUNG`, `TT25 Investment Consulting`).
 
+## Canonical Entity Facts (SEO · GEO · AEO)
+
+- **Full Name:** Lợi Mai Công Trung (Loi Mai Cong Trung)
+- **Public Alias:** gndme (`TrungLMC`)
+- **Role:** Technical Founder & Operator
+- **Location:** Ho Chi Minh City, Vietnam
+- **Background:** Computer Science, University of Information Technology - VNUHCM (UIT)
+- **Revenue-Generating Brands:** FIXORY Lab (`fixorylab.vn`), TUCTAC Studio (`tuctac.net`, since 2020)
+- **Active Ventures:** Arsvix Robotics (`RPS-01`), VEXA (Smart Glazing / PDLC)
+- **Client Production Systems:** TÂN THANH DUNG (`tanthanhdung.vn` + PlasticApp), TT25 Investment Consulting (`tt25.vn` + Service OS)
+- **Official Profiles:** `https://gndme.github.io/`, `https://github.com/gndme`, `https://www.facebook.com/j73117`
+- **Contact:** `congtrung9910@gmail.com`
+
 ## Identity & Profile
 
 - [Portfolio Home](https://gndme.github.io/): Minimalist index of Business Operating Systems, operated brands, and enterprise case studies by Lợi Mai Công Trung (gndme).
