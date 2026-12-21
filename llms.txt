@@ -14,6 +14,7 @@
 - **Client Production Systems:** TÂN THANH DUNG (`tanthanhdung.vn` + PlasticApp), TT25 Investment Consulting (`tt25.vn` + Service OS)
 - **Official Profiles:** `https://gndme.github.io/`, `https://github.com/gndme`, `https://www.facebook.com/j73117`
 - **Contact:** `congtrung9910@gmail.com`
+- **Services & Focus (VI/EN):** Xây dựng hệ điều hành doanh nghiệp theo quy trình thực tế (quản lý đơn hàng, sản xuất, dịch vụ, CRM nội bộ), website thương mại đa tiền tệ VND/USD, và hạ tầng tăng trưởng SEO/GEO/AEO (SSG, JSON-LD, `llms.txt`).
 
 ## Identity & Profile
 
@@ -43,6 +44,7 @@
 - [The New-Generation Founder: Running Multi-Brand Operations with Systems & AI Leverage](https://gndme.github.io/journal/new-generation-technical-founder/): Flagship essay on how one Technical Founder & Operator replaces a 10-person back office with systems thinking and AI leverage at FIXORY Lab & TUCTAC Studio.
 - [Người chủ thế hệ mới: Vận hành đa thương hiệu bằng Tư duy hệ thống & Đòn bẩy AI](https://gndme.github.io/journal/vi/nguoi-chu-the-he-moi/): Bản tiếng Việt về mô hình Technical Founder & Operator dùng hệ điều hành tự xây và đòn bẩy AI để vận hành FIXORY Lab và TUCTAC Studio.
 - [SEO, GEO & AEO for D2C & Local Service Brands](https://gndme.github.io/journal/d2c-seo-geo-aeo-ssg-jsonld-llmstxt/): Programmatic SSG knowledge hubs (250 pages at FIXORY Lab), Product/Offer JSON-LD, and llms.txt for D2C & local operations.
+- [SEO, GEO & AEO cho shop D2C và dịch vụ địa phương](https://gndme.github.io/journal/vi/seo-geo-aeo-cho-d2c-va-dich-vu-dia-phuong/): Bản tiếng Việt về cách triển khai Next.js SSG, JSON-LD và llms.txt gắn với vận hành thực tế tại FIXORY Lab và TUCTAC Studio.
 - [Preventing Overselling in Limited-Drop D2C with 15-Minute Checkout Holds](https://gndme.github.io/journal/prevent-overselling-15-minute-checkout-hold-postgresql/): PostgreSQL SELECT FOR UPDATE row locks and 15-minute checkout holds in FastAPI, backed by TUCTAC Studio & FIXORY Lab.
 - [Architecting Multi-Currency D2C Checkout (VND & USD) with Server-Authoritative Pricing](https://gndme.github.io/journal/multi-currency-d2c-checkout-vnd-usd-fastapi/): Unifying VND QR transfer and USD PayPal/Stripe with PII-masked public tracking, backed by TUCTAC Studio & FIXORY Lab.
 - [Web Push (VAPID) & iOS PWA App Badge with FastAPI (No Firebase)](https://gndme.github.io/journal/web-push-vapid-ios-pwa-fastapi/): Production guide for pywebpush VAPID notifications, 410 Gone cleanup, and iOS 16.4+ PWA app badges.

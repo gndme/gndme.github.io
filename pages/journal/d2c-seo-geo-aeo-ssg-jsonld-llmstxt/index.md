@@ -1,6 +1,9 @@
 ---
 layout: journal
+lang: "en"
 permalink: "/journal/d2c-seo-geo-aeo-ssg-jsonld-llmstxt/"
+alt_en: "/journal/d2c-seo-geo-aeo-ssg-jsonld-llmstxt/"
+alt_vi: "/journal/vi/seo-geo-aeo-cho-d2c-va-dich-vu-dia-phuong/"
 section: "journal"
 cursor_label: "JOURNAL"
 status_label: "BUILDER JOURNAL // ORGANIC GROWTH"
