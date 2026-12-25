@@ -9,7 +9,7 @@
 - **Role:** Technical Founder & Operator
 - **Location:** Ho Chi Minh City, Vietnam
 - **Background:** Computer Science, University of Information Technology - VNUHCM (UIT)
-- **Revenue-Generating Brands:** FIXORY Lab (`fixorylab.vn`), TUCTAC Studio (`tuctac.net`, since 2020)
+- **Revenue-Generating Brands:** FIXORY Lab (`fixorylab.vn`, 4.9/5 across 176 Google reviews), TUCTAC Studio (`tuctac.net`, since 2020)
 - **Active Ventures:** Arsvix Robotics (`RPS-01`), VEXA (Smart Glazing / PDLC)
 - **Client Production Systems:** TÂN THANH DUNG (`tanthanhdung.vn` + PlasticApp), TT25 Investment Consulting (`tt25.vn` + Service OS)
 - **Official Profiles:** `https://gndme.github.io/`, `https://github.com/gndme`, `https://www.facebook.com/j73117`
@@ -25,7 +25,7 @@
 ## Brands & Ventures
 
 - [Brands Hub](https://gndme.github.io/brands.html): Index of brands operated and built by gndme.
-- [FIXORY Lab](https://gndme.github.io/brands/fixory-lab/): Self-funded gaming hardware repair & 3D-resin custom studio operating across 2 HCMC labs (`fixorylab.vn`), running on an in-house Repair OS with automated build-time logic checks, browser gear diagnostics, and public tracking.
+- [FIXORY Lab](https://gndme.github.io/brands/fixory-lab/): Self-funded gaming hardware repair & 3D-resin custom studio operating across 2 HCMC labs (`fixorylab.vn`, 4.9/5 across 176 Google reviews), running on an in-house Repair OS with automated build-time logic checks, browser gear diagnostics, and public tracking.
 - [TUCTAC Studio](https://gndme.github.io/brands/tuctac-studio/): Self-funded D2C 1/12 collectible figure & wired soft-goods studio operating since 2020 (`tuctac.net`), running on a multi-currency Commerce OS (VND/USD) with pre-deploy schema validation and Kubelka-Munk color-mixing tools.
 - [Arsvix Robotics (RPS-01)](https://gndme.github.io/brands/arsvix/): Modular 6-DOF desktop robotic arm R&D, pre-prototype simulation and CAD verified (Three.js/SciPy FK/IK, OpenCV homography, scripted CAD tooling).
 - [VEXA](https://gndme.github.io/brands/vexa/): Smart glazing & PDLC electric film brand using Korean smart-film technology, currently pre-launch with a bilingual VI/EN web platform, interactive optical estimator, and unified internal quoting CRM built by gndme.
