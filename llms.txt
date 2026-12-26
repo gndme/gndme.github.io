@@ -12,7 +12,7 @@
 - **Revenue-Generating Brands:** FIXORY Lab (`fixorylab.vn`, 4.9/5 across 176 Google reviews), TUCTAC Studio (`tuctac.net`, since 2020, shipped to 15 countries & territories)
 - **Active Ventures:** Arsvix Robotics (`RPS-01`), VEXA (Smart Glazing / PDLC)
 - **Client Production Systems:** TÂN THANH DUNG (`tanthanhdung.vn` + PlasticApp), TT25 Investment Consulting (`tt25.vn` + Service OS)
-- **Official Profiles:** `https://gndme.github.io/`, `https://github.com/gndme`, `https://www.facebook.com/j73117`
+- **Official Profiles:** `https://gndme.github.io/`, `https://github.com/gndme`, `https://www.facebook.com/j73117`, `https://cults3d.com/en/users/gndme/3d-models`
 - **Contact:** `congtrung9910@gmail.com`
 - **Services & Focus (VI/EN):** Xây dựng hệ điều hành doanh nghiệp theo quy trình thực tế (quản lý đơn hàng, sản xuất, dịch vụ, CRM nội bộ), website thương mại đa tiền tệ VND/USD, và hạ tầng tăng trưởng SEO/GEO/AEO (SSG, JSON-LD, `llms.txt`).
 
