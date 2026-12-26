@@ -59,6 +59,7 @@
 - [tuctac.net](https://tuctac.net): Live production storefront for TUCTAC Studio.
 - [tanthanhdung.vn](https://tanthanhdung.vn): Live corporate digital ecosystem for TÂN THANH DUNG.
 - [tt25.vn](https://tt25.vn): Live digital platform for TT25 Investment Consulting.
+- [Cults3D (3D STL Files by gndme)](https://cults3d.com/en/users/gndme/3d-models): Official Cults3D store selling 1/12 figure sculpts, head parts, and printable STL accessories designed by Lợi Mai Công Trung (gndme) / TUCTAC Studio.
 
 ## Optional
 
